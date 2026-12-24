@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>驾驶场景 3DGS | Wenjie Luo</title><meta name="description" content="用约 8 秒的车载前视视频和激光扫描重建一段街道（3D Gaussian Splatting，简称 3DGS），可以在浏览器里移动视角查看；画质用没参与训练的帧离线评测。">
+<link rel="canonical" href="https://luoaini1213.github.io/cases/driving-zh.html">
+<link rel="alternate" hreflang="en" href="https://luoaini1213.github.io/cases/driving.html">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="case.css?v=20261012">
+<script src="case.js" defer></script>
+</head>
+<body class="case-page">
+<a class="skip-link" href="#content">跳到主要内容</a>
+<nav class="case-nav" aria-label="主导航"><div>
+<a class="case-logo" href="../index.html"><span class="logo-mark" aria-hidden="true"></span>Wenjie Luo</a>
+<span class="case-nav-links"><a href="index.html">工程案例</a><a href="../resumes/">按方向看</a><a class="case-language" href="driving.html" hreflang="en">EN</a>
+<button class="case-theme" type="button" aria-label="切换主题" aria-pressed="false">主题 <span aria-hidden="true">◐</span></button></span>
+</div></nav>
+<main id="content" class="case-main"><header class="case-hero"><p class="case-kicker">03 · RESEARCH TO BROWSER</p><h1>从重建实验，走到可检查的三维场景。</h1><p class="case-deck">用约 8 秒的车载前视视频和激光扫描重建一段街道（3D Gaussian Splatting，简称 3DGS），可以在浏览器里移动视角查看；画质用没参与训练的帧离线评测。</p><div class="case-actions"><a href="https://luoaini1213.github.io/driving-3dgs/">探索三维场景</a><a href="#evidence">查看源码依据</a></div></header>
+<ol class="flow-strip" aria-label="处理流程"><li><b>实验</b><span>留出帧依据</span></li><li><b>打包</b><span>固定资产 + 哈希</span></li><li><b>探索</b><span>移动 / 复位</span></li><li><b>释放</b><span>返回预览</span></li></ol>
+<div class="case-facts" aria-label="示例范围与记录"><div><strong>1 段 · 约 8 秒</strong><span>单前视相机 · Argoverse 2</span></div><div><strong>309,957</strong><span>公开场景里的三维高斯椭球数</span></div><div><strong>9,918,624 字节</strong><span>场景文件解压后的大小</span></div></div>
+<figure class="scene-preview"><img src="https://luoaini1213.github.io/driving-3dgs/assets/preview.jpg" width="960" height="540" loading="lazy" alt="Recorded 3DGS scene preview from the archived driving reconstruction"><figcaption>预览截图 · Data © 2021 Argo AI, LLC · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> · <a href="https://luoaini1213.github.io/driving-3dgs/NOTICES.txt">Asset attribution</a></figcaption></figure>
+<div class="case-layout"><aside class="case-toc" aria-label="本页导航"><a href="#problem">问题</a><a href="#decisions">实现决策</a><a href="#demo">亲自检查</a><a href="#limits">适用边界</a><a href="#evidence">来源与验证</a></aside><div>
+<section id="problem" class="case-section"><h2>问题</h2><p>训练好的场景要能在浏览器里稳定打开，也要讲清局限，别人才能判断它有没有用。这里用的是自动驾驶公开数据集 Argoverse 2 里的一段八秒视频，实验记录之外另做了一个轻量查看器。</p></section>
+<section id="decisions" class="case-section"><h2>实现决策</h2><article class="decision"><span class="decision-number">01</span><div><h3>让评测来源可见</h3><p>每 8 帧留出 1 帧不参与训练，画质和“直接复制最近一帧”比较。最早几次训练（包括这里展示的场景）初始化时用了全部激光扫描，其中有评测用的，所以深度成绩只作对照；后来的训练去掉了评测扫描，深度误差再和只用激光的基线比较。</p></div></article><article class="decision"><span class="decision-number">02</span><div><h3>先核对完整文件，再开始渲染</h3><p>服务器压缩传输时，响应头里的长度是压缩后的大小，比场景本身小。所以查看器先下载完整文件，核对解压后的字节数，再交给渲染器；返回预览会关掉整个渲染器。</p></div></article><article class="decision"><span class="decision-number">03</span><div><h3>由访客选择资源开销</h3><p>先显示一张预览截图，点击 Explore in 3D 后才加载场景和渲染器。下载与准备有独立状态；准备完成后可以移动、复位并返回预览。</p></div></article></section>
+<section id="demo" class="case-section"><h2>亲自检查</h2><p>公开页面提供实际可交互的三维场景。打开查看器，点击 Explore in 3D，拖动场景、恢复视角、返回预览，再次加载。</p><ol class="inspection-steps"><li>从预览截图开始，加载含 309,957 个高斯的场景文件（约 9.9 MB）。</li><li>移动相机、恢复视角，再通过返回预览释放渲染器。</li><li>结合源码清单、历史评测与渲染局限判断结果。</li></ol><p><a href="https://luoaini1213.github.io/driving-3dgs/">探索三维场景 →</a></p></section>
+<section id="limits" class="case-section case-limits"><h2>适用边界</h2><p>单段视频、单个前视相机、静态场景表示：动态物体、模糊、空洞和偏离轨迹的漂浮物仍存在。公开的 309,957 个高斯在 20 个留出帧上 PSNR 为 26.56 dB，直接复制最近一帧为 20.71 dB；但按感知指标 LPIPS，直接复制仍好过未删减的模型。这个 PSNR 是离线、在颜色和旋转压成字节之前测的，不是浏览器里的画质。小屏布局检查不代表实体手机性能。Data © 2021 Argo AI, LLC；AV2 衍生物按 CC BY-NC-SA 4.0 提供，仅作非商业技术展示。</p></section>
+<section id="evidence" class="case-section"><h2>来源与验证</h2><ul class="evidence-links"><li><a href="https://github.com/LUOaini1213/driving-3dgs/blob/584da6dd12db4eb81dbe8819887de62725c10bec/docs/PUBLIC_VIEWER.md">查看器与发布说明</a><span aria-hidden="true"> ↗</span></li><li><a href="https://github.com/LUOaini1213/driving-3dgs/blob/584da6dd12db4eb81dbe8819887de62725c10bec/README.md">历史实验、基线与局限</a><span aria-hidden="true"> ↗</span></li><li><a href="https://github.com/LUOaini1213/driving-3dgs/blob/584da6dd12db4eb81dbe8819887de62725c10bec/site/scene-promise.js">核对下载文件的代码</a><span aria-hidden="true"> ↗</span></li><li><a href="https://luoaini1213.github.io/driving-3dgs/source-index.json">已发布资产哈希清单</a><span aria-hidden="true"> ↗</span></li></ul><p class="source-note">源码和 CI 链接用于检查实现与复现状态；测试通过不等于部署成功或实际业务收益。</p></section>
+</div></div>
+<nav class="next-cases" aria-label="其他案例"><a href="manufacturing-zh.html">制造滚动规划 →</a><a href="ifc-review-zh.html">IFC 检查与补全 →</a></nav></main>
+<footer class="case-footer"><span>Wenjie Luo · 个人工程项目</span><a href="../index.html#contact">联系我</a><span>案例更新 · 2026-12</span></footer>
+</body></html>

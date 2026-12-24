@@ -1,0 +1,23 @@
+{
+  "project_ids": [
+    "proj-aye",
+    "proj-campusbus",
+    "proj-ce5001",
+    "proj-counterask",
+    "proj-cuda",
+    "proj-eda",
+    "proj-keeta",
+    "proj-llm",
+    "proj-llm-eval",
+    "proj-lpmip",
+    "proj-my-ask",
+    "proj-navsim",
+    "proj-packing",
+    "proj-repostguard",
+    "proj-tj1",
+    "proj-tj2",
+    "proj-tj3",
+    "proj-tj4",
+    "proj-vllm"
+  ]
+}

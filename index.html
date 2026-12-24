@@ -1,0 +1,1066 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="罗文杰 Wenjie Luo · NUS 土木硕。全能型工程师：土木交通、AI 工具和产品、数据和物流都能做。数字由程序算，关键一步由人确认。大部分项目开源。">
+    <meta name="keywords" content="罗文杰, Wenjie Luo, NUS, Agent, HITL, 评测, Civil Buddy, malaysia-auto-ask">
+    <meta name="author" content="罗文杰">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#2a78d6">
+    <link rel="canonical" href="https://luoaini1213.github.io">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="alternate" hreflang="en" href="https://luoaini1213.github.io/en.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://luoaini1213.github.io">
+    <title>罗文杰 | Wenjie Luo — 全能型工程师</title>
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="罗文杰 | Wenjie Luo — 全能型工程师">
+    <meta property="og:description" content="土木交通、AI 工具和产品、数据和物流都能做。数字由程序算，关键一步由人确认，大部分评测可以重跑。">
+    <meta property="og:url" content="https://luoaini1213.github.io">
+    <meta property="og:image" content="https://luoaini1213.github.io/images/og-preview.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:locale" content="zh_CN">
+    <meta property="og:site_name" content="Wenjie Luo">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="罗文杰 | Wenjie Luo — 全能型工程师">
+    <meta name="twitter:description" content="土木交通、AI 工具和产品、数据和物流都能做。数字由程序算，关键一步由人确认，大部分评测可以重跑。">
+    <meta name="twitter:image" content="https://luoaini1213.github.io/images/og-preview.jpg">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "罗文杰",
+      "alternateName": "Wenjie Luo",
+      "url": "https://luoaini1213.github.io",
+      "email": "e1576499@u.nus.edu",
+      "jobTitle": "AI Product Builder · Agentic workflows",
+      "affiliation": { "@type": "CollegeOrUniversity", "name": "National University of Singapore" },
+      "alumniOf": [{ "@type": "CollegeOrUniversity", "name": "Chang'an University" }],
+      "knowsAbout": ["AI Product Management", "Human-in-the-loop agents", "Supply chain operations", "Traffic simulation"],
+      "sameAs": [
+        "https://github.com/LUOaini1213",
+        "https://github.com/LUOaini1213/civil-buddy",
+        "https://github.com/LUOaini1213/malaysia-auto-ask"
+      ],
+      "address": { "@type": "PostalAddress", "addressLocality": "Singapore", "addressCountry": "SG" }
+    }
+    </script>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">跳到主要内容</a>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo"><span class="logo-mark" aria-hidden="true"></span>Wenjie Luo</a>
+            <ul class="nav-links">
+                <li><a href="#about">关于</a></li>
+                <li><a href="#insights">判断</a></li>
+                <li><a href="#experience">经历</a></li>
+                <li><a href="#cases">案例</a></li>
+                <li><a href="#projects">项目</a></li>
+                <li><a href="#contact">联系</a></li>
+                <li><a href="en.html" class="nav-lang" hreflang="en" title="English version">EN</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle" aria-label="切换暗色模式" title="切换暗色模式">
+                <svg class="sun-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M12 7a5 5 0 100 10 5 5 0 000-10zM12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+                <svg class="moon-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" fill="currentColor"/></svg>
+            </button>
+            <button class="nav-toggle" aria-label="打开导航菜单" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-copy">
+                <p class="hero-kicker">全能型工程师 · All-round Engineer</p>
+                <div class="hero-id">
+                    <div class="hero-avatar">
+                        <img src="images/avatar.jpg" alt="罗文杰" width="72" height="72" onerror="var fb=this.parentElement.querySelector('.avatar-fallback');if(fb){this.style.display='none';fb.style.display='flex';}">
+                        <div class="avatar-fallback" style="display:none;">WL</div>
+                    </div>
+                    <div>
+                        <h1 class="hero-name">罗文杰</h1>
+                        <p class="hero-name-en">Wenjie Luo</p>
+                    </div>
+                </div>
+                <p class="hero-tagline">
+                    NUS 土木硕 · 土木交通、AI 工具和产品、数据和物流<br>
+                    可靠 Agent：LLM 编排 × 确定性工具 × HITL × 评测
+                </p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">看精选项目</a>
+                    <a href="resumes/" class="btn btn-outline">按方向看项目</a>
+                </div>
+                <p class="hero-cta-note">预计 2027.01 毕业 · 新加坡</p>
+                <div class="hero-social">
+                    <a href="https://github.com/LUOaini1213" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub">
+                        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" fill="currentColor"/></svg>
+                    </a>
+                    <a href="mailto:e1576499@u.nus.edu" title="Email" aria-label="发送邮件">
+                        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" fill="currentColor"/></svg>
+                    </a>
+                    <a href="#contact" title="联系" aria-label="跳转到联系区块">
+                        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z" fill="currentColor"/></svg>
+                    </a>
+                </div>
+            </div>
+
+            <aside class="hero-console" aria-label="可核对的工作台预览">
+                <div class="console-banner">
+                    <span class="mode-pill">数字都有出处</span>
+                    工作台预览 · 不是上线业务
+                </div>
+                <div class="tiles">
+                    <div class="tile">
+                        <div class="lbl">装箱评测</div>
+                        <div class="val">128</div>
+                        <div class="sub">16 份货物清单 × 8 轮，71 次装得下</div>
+                    </div>
+                    <div class="tile">
+                        <div class="lbl">问不清就停</div>
+                        <div class="val">12<span class="val-split">/12</span></div>
+                        <div class="sub">EDA Copilot · 我自己出的题里，该停的 12 题都停了</div>
+                    </div>
+                    <div class="tile">
+                        <div class="lbl">对照实验</div>
+                        <div class="val">200</div>
+                        <div class="sub">CE5001 · 洪水仿真，比较规则和模型</div>
+                    </div>
+                    <div class="tile">
+                        <div class="lbl">不用调模型</div>
+                        <div class="val">76<span class="val-split">%</span></div>
+                        <div class="sub">CE5212 · 180 次检查里的 137 次</div>
+                    </div>
+                </div>
+                <div class="console-chat">
+                    <div class="msg user">这批料几个柜？坐标对吗？</div>
+                    <div class="msg bot">
+                        <div class="bot-head"><span class="dot"></span> Civil Buddy</div>
+                        <div class="route-badges"><span>工具 · 装箱</span><span>人工确认 · HITL</span></div>
+                        <p>读懂问题 → 选工具 → 程序分好箱，给出建议柜数 → 人确认 → 算出实际柜数和坐标。数字都来自装箱引擎，不是模型写的。</p>
+                        <div class="cites">
+                            <a class="cite" href="https://github.com/LUOaini1213/civil-buddy" target="_blank" rel="noopener">
+                                <span class="c-head"><span class="code">civil-buddy</span> 66 个岗位 · 人工确认 · 128 次评测</span>
+                            </a>
+                            <a class="cite" href="https://github.com/LUOaini1213/civil-buddy/tree/main/docs/eval/fanout16x8-2026-09-02" target="_blank" rel="noopener">
+                                <span class="c-head"><span class="code">fanout16x8</span> 128 次装箱的逐次记录</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </header>
+
+    <section id="about" class="section">
+        <div class="container" id="main-content">
+            <h2 class="section-title">关于我</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>
+                        我是<strong>罗文杰</strong>，NUS 土木工程硕士（运输与城市交通），预计 <strong>2027 年 1 月</strong>毕业。做 <strong>Agentic AI 产品</strong>：复杂工程流程里，LLM 只负责编排，数字由工具算，高风险的事要人点头，评测可以重跑。
+                    </p>
+                    <p>
+                        现在在新加坡远东幕墙做<strong>项目工程师（实习）</strong>：政府办公楼幕墙样板项目，跟踪近 <strong>100</strong> 张采购单、<strong>12</strong> 类材料、<strong>14</strong> 家国内供应商，协调 <strong>10</strong> 余个货柜的装柜、报关与到场，跟进现场进度。
+                        开源侧
+                        <a href="https://github.com/LUOaini1213/civil-buddy" target="_blank" rel="noopener">Civil Buddy</a>
+                        是主产品：覆盖 66 个岗位的土木工作台。装箱时程序先分箱、给出建议柜数，人确认后再算实际柜数和每箱的位置。
+                        不是已经上线的业务。
+                    </p>
+                    <p>
+                        在奇瑞做过竞品战胜 / 战败和用户反馈（VOC）分析；在彩讯写过带验收标准的 PRD。现场这几个月让我更清楚：想让人放心用 Agent，哪一步要人确认，得一开始就写进产品，不能事后补。
+                    </p>
+                    <div class="about-quick-facts">
+                        <div class="fact"><span class="fact-icon">📍</span><span>新加坡</span></div>
+                        <div class="fact"><span class="fact-icon">🎓</span><span>NUS MSc · 2027.01</span></div>
+                        <div class="fact"><span class="fact-icon">🏗️</span><span>远东 · 项目工程师</span></div>
+                        <div class="fact"><span class="fact-icon">🧩</span><span>Agent · 人工确认（HITL）· 评测</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="insights" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">我怎么判断</h2>
+            <p class="section-lead">从项目里抽出的四条判断。</p>
+            <div class="blog-grid insights-grid">
+                <a href="#proj-packing" class="blog-card insight-card">
+                    <div class="blog-card-date">装箱</div>
+                    <h3>硬数字走程序，模型只调度</h3>
+                    <p>坐标、柜数、能不能投标，都不能让模型直接写。靠人确认和对照评测把关，不靠换更大的模型。</p>
+                    <div class="blog-card-tags"><span>HITL</span><span>评测</span></div>
+                    <span class="insight-link">Civil Buddy →</span>
+                </a>
+                <a href="#proj-llm" class="blog-card insight-card">
+                    <div class="blog-card-date">CE5212 · 课程实验</div>
+                    <h3>实时系统里，先过规则，再问模型</h3>
+                    <p>规则先提议，模型只答同不同意。早先让它直接写控制指令，它照抄占位文字，指令不起作用。改成审批后，一次课程仿真的 180 次检查里，137 次（76%）不用调用模型；其余 43 次它全部批准，所以还看不出它会不会把关。</p>
+                    <div class="blog-card-tags"><span>LLM</span><span>审批</span></div>
+                    <span class="insight-link">看实验 →</span>
+                </a>
+                <a href="#proj-ce5001" class="blog-card insight-card">
+                    <div class="blog-card-date">CE5001</div>
+                    <h3>GPS 重路由往往已经够用</h3>
+                    <p>洪水仿真的两个片区里，车辆能按实时路况自动改道时，韧性损失（洪水期间平均车速比平时低多少、低多久，累计起来）比不能改道时低 57% 到 77%；再加规则或模型，结果从低 11% 到高 22% 不等，没有稳定的好处。</p>
+                    <div class="blog-card-tags"><span>导航改道</span><span>韧性</span></div>
+                    <span class="insight-link">看研究 →</span>
+                </a>
+                <a href="#proj-my-ask" class="blog-card insight-card">
+                    <div class="blog-card-date">问数</div>
+                    <h3>口径不清就停，每个数都要能追到源表</h3>
+                    <p>「销量」先问是协会批发还是上牌，问清再出数；每个数都带口径说明和来源表。问口径是什么意思时，用关键词匹配找说明，不用向量库——够用、可解释。</p>
+                    <div class="blog-card-tags"><span>SQL</span><span>血缘</span></div>
+                    <span class="insight-link">malaysia-auto-ask →</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="section">
+        <div class="container">
+            <h2 class="section-title">教育</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <span class="timeline-date">2025.08 – 2027.01</span>
+                            <span class="timeline-badge">在读</span>
+                        </div>
+                        <h3>新加坡国立大学 <span class="text-muted">| NUS</span></h3>
+                        <p class="timeline-degree">土木工程硕士 · 运输与城市交通</p>
+                        <p class="timeline-meta">非计算机班。</p>
+                        <p class="exp-summary" style="margin:0.75rem 0 0.5rem">
+                            修读课程：<strong>CEE5901QA</strong> 机器学习基础、<strong>CEE5901QB</strong> 高级 AI 方法；另有交通规划、智能交通与仿真。
+                        </p>
+                        <div class="timeline-courses">
+                            <span class="course-tag">CEE5901QA · ML Foundations</span>
+                            <span class="course-tag">CEE5901QB · Advanced AI for CEE</span>
+                            <span class="course-tag">交通流与控制</span>
+                            <span class="course-tag">智能交通与仿真</span>
+                            <span class="course-tag">交通规划</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <span class="timeline-date">2021.09 – 2025.06</span>
+                        </div>
+                        <h3>长安大学 <span class="text-muted">| 211 · 卓越工程师班</span></h3>
+                        <p class="timeline-degree">交通运输学士</p>
+                        <p class="timeline-meta">前五学期加权成绩专业 22 人中第 3</p>
+                        <p class="exp-summary" style="margin:0.5rem 0 0">相关课程：高等数学I（一）93、大学计算机 90、Python程序设计。班级团支部书记 2024.09–2025.06。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">经历</h2>
+            <p class="section-lead">材料清单、供应商检测、运输和现场进度。重复劳动做成脚本。</p>
+
+            <article class="exp-integrated" id="exp-fareast">
+                <header class="exp-integrated-header">
+                    <div class="timeline-header">
+                        <span class="timeline-date">2026.06 – 至今</span>
+                        <span class="timeline-badge badge-eng">项目工程师</span>
+                        <span class="timeline-badge badge-live">新加坡 · 在岗</span>
+                    </div>
+                    <h3>新加坡远东幕墙（Far East Facade） <span class="text-muted">| 项目工程师（实习）</span></h3>
+                    <p class="timeline-degree">半导体厂房幕墙项目 · 同期服务 LTA 大楼</p>
+                    <ul class="exp-list">
+                        <li><strong>材料与供应商：</strong>政府办公楼幕墙样板项目，跟踪近 100 张采购单、12 类材料、14 家国内供应商及新加坡、马来西亚分包；协调 10 余个货柜（中国→新加坡 / 马来西亚）的装柜清单、报关单据与到场计划，在项目周会对齐交付与安装节点。</li>
+                        <li><strong>现场进度：</strong>跟进幕墙安装进度与质量，参与项目周会和分包商协调。</li>
+                        <li><strong>邮件工具：</strong>用 Python 拉取供应商发运 / 检测邮件，抽出到货和检测字段，替代手抄台账。</li>
+                    </ul>
+                    <div class="exp-tags">
+                        <span>采购单</span><span>货柜与报关</span><span>Python</span>
+                        <span>项目周会</span>
+                    </div>
+                </header>
+            </article>
+
+            <h3 class="exp-subheading">实习</h3>
+            <div class="timeline timeline-compact">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <span class="timeline-date">2026.05 – 2026.06</span>
+                            <span class="timeline-badge badge-pm">产品</span>
+                        </div>
+                        <h3>奇瑞国际 <span class="text-muted">| 产品实习生</span></h3>
+                        <ul class="exp-list">
+                            <li><strong>竞品与用户洞察：</strong>竞品战胜 / 战败、造型对比与抱怨挖掘；构建 15 个用户画像、输出 5 份 VOC，支撑产品定义与改款。</li>
+                            <li><strong>区域销量：</strong>按车长 / 价格 / 注册量做气泡图，跟踪目标市场销量趋势。</li>
+                            <li><strong>KD 地产化：</strong>甘特图跟踪生产、物流、合规节点与关键路径。</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <span class="timeline-date">2025.06.02 – 2025.08.04</span>
+                            <span class="timeline-badge badge-pm">产品</span>
+                        </div>
+                        <h3>彩讯科技 <span class="text-muted">| 产品实习生</span></h3>
+                        <ul class="exp-list">
+                            <li>针对抽奖入口位于页面底部、不易被用户发现的问题，将入口调整为页面侧边弹窗，提升入口可见性；完成相关需求梳理与交互原型设计，跟进开发及功能验证。</li>
+                            <li>独立撰写3份PRD，使用Axure完成5个核心页面原型，方案获采纳并进入开发排期；跟踪缺陷修复与复验，推动解决10余项问题。</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <span class="timeline-date">2024.12 – 2025.04</span>
+                            <span class="timeline-badge badge-supply">供应链</span>
+                        </div>
+                        <h3>康捷空（Expeditors，广州） <span class="text-muted">| Agent - Customs Brokerage, Intern</span></h3>
+                        <ul class="exp-list">
+                            <li><strong>多方协同：</strong>对接船公司、客户、报关行，开具和审核报关单。现场用英文。</li>
+                            <li><strong>流程优化：</strong>优化现有 Excel 单证核对流程，处理效率提升约 30%。</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="cases" class="section case-entry-section">
+        <div class="container">
+            <p class="case-entry-kicker">可检查的工程工作流 · 2026.10</p>
+            <h2 class="section-title">打开演示，再看实现依据。</h2>
+            <p class="section-lead">三个能打开的演示：机器故障后重排生产、检查 BIM 模型的属性和单位、在浏览器里看重建的街道。每个都写明做法、依据和局限。</p>
+            <div class="case-entry-links">
+                <a href="cases/manufacturing-zh.html"><span>01 · 制造规划</span><b>故障 → 比较 → 确认 → 继续</b><small>网页回放录好的结果，本地可运行求解器</small></a>
+                <a href="cases/ifc-review-zh.html"><span>02 · BIM 模型检查（IFC）</span><b>类型与单位 → 补全 → 复核</b><small>自建的三块楼板小模型，附完整检查报告</small></a>
+                <a href="cases/driving-zh.html"><span>03 · 驾驶场景三维重建</span><b>离线实验 → 浏览器三维探索</b><small>约 8 秒车载视频重建的真实街道，附离线评测</small></a>
+            </div>
+            <p class="case-entry-more"><a href="cases/">查看全部案例 →</a></p>
+        </div>
+    </section>
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title">精选项目</h2>
+            <p class="section-lead">先看三个项目：GPU 计算、工程 Agent 和可观测性。更多研究与课程项目在下方索引。</p>
+            <div class="projects-grid projects-selected">
+                <article class="project-card project-featured" id="proj-tj3">
+                    <div class="project-card-header">
+                        <span class="project-year">2026.09</span>
+                        <span class="project-type">TechJam Track 3 · GPU kernel</span>
+                    </div>
+                    <h3>fp16x3-transformer · 在 fp16 张量核上保留 fp32 级精度</h3>
+                    <p class="project-affil">2026 年 10 月复测：三次 T4 GPU 会话 · 13 种形状（模型与输入尺寸）· 117 次精度检查 · 竞赛未入围</p>
+                    <div class="project-tech">
+                        <span>SDPA 融合注意力</span><span>torch.compile</span><span>数值等价</span>
+                    </div>
+                    <ul class="project-details">
+                        <li><strong>方法</strong>　注意力用融合实现（SDPA），不存整张分数矩阵；线性层用自写的 Triton 核把 fp32 数拆成高、低两个 fp16，在张量核上做一次补偿矩阵乘，误差仍是 fp32 级。</li>
+                        <li><strong>证据</strong>　三次 T4 会话的中位加速 <strong>2.875×</strong>，对比的是比赛给的 FP32 参考实现（要存整张注意力分数矩阵）。大头来自融合注意力；9 月对照实验里，不用 fp16x3 是 2.30×，用上是 2.83×。117 次精度检查全部通过，最大绝对误差 <span class="measurement">9.83e-6</span>，门限 2e-3。</li>
+                        <li><strong>启动时间</strong>　另有一档配置跳过 torch.compile，首次调用从 10.6–37.7 秒降到 3.7–8.0 秒。门槛是稳定后最多比原配置慢 2%：两次 T4 会话里，13 种形状分别有 12 种和 13 种达标，没达标的那种补测 3 次过 2 次，所以仍需手动启用。234 项精度检查两次都全过。上面的 2.875× 是加这一档之前测的。</li>
+                    </ul>
+                    <details class="project-evidence"><summary>2026 年 9 月实验与竞赛版本的完整说明</summary>
+                    <ul class="project-details">
+                        <li><strong>问题</strong>　最狠的一档 seq_len=100000，基线光注意力分数矩阵就要约 20.5 TB 显存——不是快慢问题，是压根跑不起来。</li>
+                        <li><strong>做什么</strong>　用 SDPA 融合注意力（memory-efficient 后端）将注意力分数存储由 O(S²) 降至 O(S)，注意力计算量仍为 O(S²)；再对 100k 那档做批分块写进预分配张量。保留全部基线子模块与参数名，只重写前向，保证权重严格拷贝可比。</li>
+                        <li><strong>结果</strong>　13/13 可评形状 PASS，最差绝对误差 9.5e-6（门限 2e-3）；相对 FP32 参考实现中位加速 <strong>2.83×</strong>（T4，逐形状三次独立跑的中位，区间 1.57×–5.22×）/ 2.07×（P100，只有融合注意力）。另以 FP16 完成 100k 序列前向，T4 峰值显存 14.2 GB、耗时 184 s；该档无完整 FP32 基线，不计入上述加速统计，精度在截短序列上以 FP32 验证。</li>
+                        <li><strong>进一步加速</strong>　自写 <strong>fp16x3</strong> 线性层：操作数拆成 fp16 hi + lo 一对，送一次 K 三倍的 cuBLAS 张量核 GEMM——<strong>在 fp16 张量核上拿到 fp32 级精度</strong>，GEMM 受限那一档 1.09× → 1.57×，中位 2.30× → 2.83×。代价是最差误差从 3.2e-6 升到 9.5e-6，离门限仍有约 200 倍余量。</li>
+                        <li><strong>取舍</strong>　在可评形状中，直接用 fp16 autocast 能到 4.01×，但最差绝对误差 2.04e-3 已越过 atol=0.002，只能靠相对误差那条过关，因此默认关闭；这些形状采用 fp16x3 路径，绝对误差远低于门限。</li>
+                        <li><strong>三个手写核家族全部实测，只上了一个</strong>　fp16x3 上线；融合 add+LayerNorm 打平 Inductor 但没打赢、拆操作数的注意力核精度到 fp32 级却输速度，两个都默认关。留档后端探针显示：当时 Torch 环境的 FLASH_ATTENTION 后端在 P100 与 T4 上均不可用。</li>
+                    </ul>
+                    </details>
+                    <div class="project-actions">
+                        <a href="https://github.com/LUOaini1213/fp16x3-transformer" class="btn btn-sm btn-primary" target="_blank" rel="noopener">GitHub</a>
+                        <a href="https://github.com/LUOaini1213/fp16x3-transformer/blob/c8fe1cf7807d5633a1b75773d2ab03461318cb22/results/next/usability_summary.md" class="btn btn-sm btn-outline" target="_blank" rel="noopener">复测报告</a>
+                        <a href="https://github.com/LUOaini1213/fp16x3-transformer/blob/0936d91bc38752aecd9e066287d8f4c47652dee7/README.md#what-the-measurements-support" class="btn btn-sm btn-outline" target="_blank" rel="noopener">运行证据总览</a>
+                        <a href="https://github.com/LUOaini1213/fp16x3-transformer/blob/0936d91bc38752aecd9e066287d8f4c47652dee7/docs/QUICKSTART.md" class="btn btn-sm btn-outline" target="_blank" rel="noopener">运行与校验指南</a>
+                    </div>
+                </article>
+
+                <article class="project-card project-featured" id="proj-packing">
+                    <div class="project-card-header">
+                        <span class="project-year">2026</span>
+                        <span class="project-type">开源 · 装箱</span>
+                    </div>
+                    <h3>Civil Buddy · 装箱引擎 + 工作台</h3>
+                    <p class="project-affil">Python 装箱引擎 · Rust 工作台 · MIT 许可</p>
+                    <div class="project-tech">
+                        <span>Python</span><span>HITL</span><span>Eval</span><span>FastAPI</span>
+                    </div>
+                    <ul class="project-details">
+                        <li>土木工作台，16 大类 / 66 个岗位，每岗按 SOP 出草稿。其中装箱岗接了计算引擎：坐标和柜数由它算，模型不写。</li>
+                        <li>装箱岗：在装柜台页面，一句话或物料表进来，程序先分好箱，给出建议柜数；人点确认后，再算实际柜数和每箱的位置，画出 3D 图。在工作台对话里点名一份装箱单时没有这道确认，程序一次算完，写成内部草稿。</li>
+                        <li>用 2 个公开样本派生 16 份货物清单（每份 4 种或 7 种货，每种只装 1 件），各跑 8 轮（其中 2 轮把货加长），共 128 次装箱全部跑完：71 次装得下；另外 57 次都有货平放时比柜子还宽，装不进去，交回给人改。每次提交，CI 重跑其中 2 份。本机流程：成箱 → 确认 → 出图。</li>
+                    </ul>
+                    <div class="project-highlight">
+                        <span class="highlight-label">原则</span>
+                        <span>数字由工具算，模型只调度</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://github.com/LUOaini1213/civil-buddy" class="btn btn-sm btn-primary" target="_blank" rel="noopener">GitHub</a>
+                        <a href="https://github.com/LUOaini1213/civil-buddy/blob/main/docs/civil-buddy/prd-pack-ship.md" class="btn btn-sm btn-outline" target="_blank" rel="noopener">用户路径</a>
+                        <a href="https://github.com/LUOaini1213/civil-buddy/releases" class="btn btn-sm btn-outline" target="_blank" rel="noopener">工作台试用包（不含装箱引擎）</a>
+                    </div>
+                </article>
+
+                <article class="project-card project-featured" id="proj-tj1">
+                    <div class="project-card-header">
+                        <span class="project-year">2026.09</span>
+                        <span class="project-type">TechJam Track 1 · Agent 中间件</span>
+                    </div>
+                    <h3>Glass Box · Agent 可观测中间件</h3>
+                    <p class="project-affil">TypeScript / Fastify · 无 Key 回放演示 · 竞赛未入围</p>
+                    <div class="project-tech">
+                        <span>OpenTelemetry</span><span>Trace</span><span>Redaction</span><span>策略拦截</span>
+                    </div>
+                    <ul class="project-details">
+                        <li><strong>问题</strong>　Agent 跑完只看得到最后输出。中间调了什么工具、哪步失败、花了多少 token、有没有把密钥读出去，全是黑盒。</li>
+                        <li><strong>做什么</strong>　把每次运行画成时间线，模型回合、工具调用、策略检查各占一条，按 OpenTelemetry GenAI 语义约定命名；一个 <code>GET /api/runs/:id/trace</code> 取出这次运行的全部记录，出错的那一步可以直接点开。</li>
+                        <li><strong>导出恢复</strong>　记录可按 OTLP 协议导出到外部监控，每次运行都能看到对方收下、拒绝还是没确认。用本机的测试接收端试过 503、超时和强杀进程，重启后都能接着发。对方刚收下、本地还没记上就崩溃的话，那一批仍可能重发。</li>
+                        <li><strong>密钥防护</strong>　记录写盘、发给网页之前，先抹掉已配置的 Key 和形似密钥的字符串；想读密钥的提示词按文本规则拒绝，运行中出现这类命令就中止；选用容器模式时，每轮对话起一次性容器。</li>
+                        <li><strong>边界</strong>　Playground / Agent CRUD / Codex Runtime / ECS 路径来自官方 starter，我加的是可观测层；单用户 PoC，容器不是多租户隔离。</li>
+                    </ul>
+                    <div class="project-actions">
+                        <a href="https://github.com/LUOaini1213/track1" class="btn btn-sm btn-primary" target="_blank" rel="noopener">GitHub</a>
+                        <a href="https://github.com/LUOaini1213/track1/blob/main/docs/OTLP_DELIVERY.md" class="btn btn-sm btn-outline" target="_blank" rel="noopener">恢复与开销报告</a>
+                        <a href="https://youtu.be/ARw1wfMX-JU" class="btn btn-sm btn-outline" target="_blank" rel="noopener">3 分钟 demo</a>
+                    </div>
+                </article>
+            </div>
+            <div class="project-index" aria-labelledby="project-index-heading">
+                <h3 id="project-index-heading">更多项目</h3>
+                <p>按标题展开，看方法、结果、证据和局限。</p>
+                <details class="project-index-item" id="proj-keeta">
+                    <summary><span class="project-index-title">Keeta 评论分析 · 可复算的跨市场客户反馈</span><span class="project-index-meta">公开数据 · 文本分析</span></summary>
+                    <div class="project-index-content">
+                    <div class="project-card-header"><span class="project-year">2026</span><span class="project-type">个人项目 · 客户反馈分析</span></div>
+                    <p class="project-affil">公开 App Store 评论 · 不隶属于 Keeta / 美团</p>
+                    <div class="project-tech"><span>Python</span><span>SQL</span><span>Ollama</span><span>Bootstrap</span></div>
+                    <ul class="project-details">
+                        <li>分析 2026-09-27 固定快照中的 2,572 条评论，覆盖 7 个市场（每个市场最多取最新 500 条，时段长短不一）；看板展示低星评论中的主题占比、市场差异和小样本提示。</li>
+                        <li>比较多语言规则与本地 LLM 标注；SQL 指标通过独立 pandas 实现复算，报告、看板和数据口径在 CI 中核对。</li>
+                        <li>180 条参考标注由 AI 辅助制作，非独立人工标注；主动评论样本不代表总体满意度，也不能证明业务影响。</li>
+                    </ul>
+                    <div class="project-actions"><a href="https://luoaini1213.github.io/keeta-review-voc/" class="btn btn-sm btn-primary" target="_blank" rel="noopener">在线看板</a><a href="https://github.com/LUOaini1213/keeta-review-voc/blob/main/REPORT.md" class="btn btn-sm btn-outline" target="_blank" rel="noopener">分析报告</a><a href="https://github.com/LUOaini1213/keeta-review-voc" class="btn btn-sm btn-outline" target="_blank" rel="noopener">GitHub</a></div>
+                    </div>
+                </details>
+                <details class="project-index-item" id="proj-llm-eval">
+                    <summary><span class="project-index-title">LLM 评委实验 · 多数票什么时候会误导</span><span class="project-index-meta">开源 · 模型评测</span></summary>
+                    <div class="project-index-content">
+                    <div class="project-card-header"><span class="project-year">2026</span><span class="project-type">开源 · 模型评测</span></div>
+
+                    <p class="project-affil">Project Moonshot · 本地模型 · 可复算的实验记录</p>
+                    <div class="project-tech"><span>Python</span><span>Ollama</span><span>Bootstrap</span><span>Moonshot</span></div>
+                    <ul class="project-details"><li>比较单评委与多评委，并审计参考答案、位置偏差和表达方式对判分的影响。</li>
+                        <li>多数评委不会判的题，多数票就会误导：96 条 SQL 答案上，五个 3–4B 本地模型的多数票判对 58%，单用 qwen3.5:4b 判对 91%。原始判断和主实验开跑前写定的方案都在仓库里。</li>
+                        <li>主比较是拿五个评委的多数票和试跑里最准的单个评委 phi4-mini 比：400 条答案上，多数票的准确率高 2.25 个百分点；事后按 188 道题整题重抽样，95% 区间是 [-0.25, 4.98]，不能说多数票更准。五个种子、两档抽样次数、两种重抽样方式的 20 个区间都跨过 0。</li>
+                        <li>题集由我自建，对错按规则判定（比对数值或 SQL 执行结果）；项目独立于 AI Verify Foundation / IMDA。</li></ul>
+                    <div class="project-actions"><a href="https://github.com/LUOaini1213/llm-eval-experiments" class="btn btn-sm btn-primary" target="_blank" rel="noopener">GitHub</a><a href="https://github.com/LUOaini1213/llm-eval-experiments/blob/main/results/e1/cluster_sensitivity.md" class="btn btn-sm btn-outline" target="_blank" rel="noopener">统计敏感性报告</a></div>
+                </div>
+                </details>
+                <details class="project-index-item" id="proj-navsim">
+                    <summary><span class="project-index-title">NAVSIM 能力阶梯 · 规划分数到底卡在哪</span><span class="project-index-meta">开源 · 智驾评测</span></summary>
+                    <div class="project-index-content">
+                    <div class="project-card-header">
+                        <span class="project-year">2026.08 – 2026.10</span>
+                        <span class="project-type">开源 · 智驾评测</span>
+                    </div>
+
+                    <p class="project-affil">navtest 全量 12,146 场 / 44 段行车 · 用 navtrain 的 98,318 场训练 · 每种输入训三个随机种子</p>
+                    <div class="project-tech">
+                        <span>NAVSIM</span><span>消融</span><span>置信区间</span><span>基线复现</span>
+                    </div>
+                    <ul class="project-details">
+                        <li><strong>问题</strong>　NAVSIM v1.1 是自动驾驶规划的公开评测，分数叫 PDMS，满分是 1。这个分数是被什么卡住的：网络不够大，还是看不见该看的？跑一个基线看不出来。</li>
+                        <li><strong>做法</strong>　让规划器看到不同的信息（加速度、周围物体的真值框、地图中心线、人类速度、人类走过的路径），用同一套评分数据给全部 12,146 场打分。方括号里是按整段行车重抽样的 95% 区间。管线复现了公开基线：恒速 0.207（论文 0.206）、官方 EgoStatusMLP 的三个种子 0.655 / 0.674 / 0.663（论文 0.664±0.009）、人类轨迹 0.946（论文 0.948）。</li>
+                        <li><strong>结论一</strong>　手写的运动学规则得 0.489；加地图中心线多得 <strong>+0.296</strong>［+0.233, +0.356］，加真值框与刹车多得 +0.040［+0.028, +0.051］。这里信息和控制律是一起变的，不能把两者的比值读成地图和物体各值多少。</li>
+                        <li><strong>结论二</strong>　有了地图以后，速度和路径剩下的空间差不多：换成人类的速度多得 0.049；换成人类走过的路径，原始计分只多 0.010，因为我沿路径取点的方式拉低了舒适度，舒适度都按满分算则多得 0.047。</li>
+                        <li><strong>结论三</strong>　我训练的小型 MLP 规划器有了地图后，再喂最近 8 个物体的真值框，分数反而降 <strong>0.041</strong>［0.016, 0.067］，开环损失几乎不动（0.290 → 0.295）。降的分里有 54% 来自新加坡的两段行车。</li>
+                        <li><strong>常用指标只能粗筛</strong>　开环误差（ADE，预测轨迹离人类轨迹的平均距离）与 PDMS 的排序相关，在 9 个带地图的模型上是 <strong>−0.83</strong>，只看 7 个有竞争力的是 <strong>−0.64</strong>。误差最低的两个正是分数最高的两个，其余几个的名次会颠倒：dropout 0.2 比不加正则误差更小（0.768 对 0.820 米），分数却更低（0.805 对 0.818，各一个种子），不过按整段行车重抽样，这个分差不显著。</li>
+                        <li><strong>边界</strong>　同一个 MLP 架构在早先 563 场里留出的 135 场上输给同样有地图的手写规则（0.527 对 0.730），训练数据和评测场景都扩大后在全量上反过来（0.823 对 0.785），所以上面的结论只用全量数据。PDMS 来自非反应式仿真，不是闭环，其它车回放日志不响应；用了真值地图或真值框的规划器是分析工具，不可部署；用相机或激光雷达的规划器（如 TransFuser）没有跑。</li>
+                    </ul>
+                    <div class="project-highlight">
+                        <span class="highlight-label">最想讲的</span>
+                        <span>开环误差只能粗筛：能筛掉被正则化搞坏的模型，但分数接近的模型之间，名次靠不住。</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://github.com/LUOaini1213/navsim-ability-ladder" class="btn btn-sm btn-primary" target="_blank" rel="noopener">GitHub</a>
+                        <a href="https://github.com/LUOaini1213/navsim-ability-ladder/blob/main/results/navtest/session_clustered.md" class="btn btn-sm btn-outline" target="_blank" rel="noopener">置信区间表</a>
+                    </div>
+                </div>
+                </details>
+                <details class="project-index-item" id="proj-cuda">
+                    <summary><span class="project-index-title">cuda-fused-layernorm · 手写 CUDA 与 Triton 同卡对照</span><span class="project-index-meta">开源 · GPU kernel</span></summary>
+                    <div class="project-index-content">
+                    <div class="project-card-header">
+                        <span class="project-year">2026.09</span>
+                        <span class="project-type">开源 · GPU kernel</span>
+                    </div>
+
+                    <p class="project-affil">CUDA C++ (NVRTC) · T4 同卡三方对照 · 12 组</p>
+                    <div class="project-tech">
+                        <span>CUDA C++</span><span>Triton</span><span>warp-shuffle</span><span>受控对照</span>
+                    </div>
+                    <ul class="project-details">
+                        <li><strong>做什么</strong>　把 Triton 写的「残差相加 + LayerNorm」融合算子用 CUDA C++（NVRTC）重写：warp-shuffle + shared-memory 块规约，带精度门和数值稳定性扫描。</li>
+                        <li><strong>结果</strong>　同一张 T4 上单独测这个算子，共 12 组形状与精度：对 PyTorch eager 的中位加速，Triton 是 1.341×，我的 CUDA 版是 1.087×。CUDA 版在 12 组里都比 Triton 慢（中位 <strong>0.812×</strong>，最高 0.997×）；接进 6 层 Transformer 后，对 eager 也没有加速（中位 0.983×）。</li>
+                        <li><strong>还没弄清的</strong>　两边都用固定的启动参数。线程数解释不了全部差距：D=1024 时两边每行都是 256 线程，CUDA 版仍只有 Triton 的 0.851×（fp32）和 0.844×（fp16）。</li>
+                        <li><strong>精度</strong>　已记录的每次运行都把 eps（防止除零的常数）传错了，fp32 误差约为 eager 的 20 倍，过不了精度门。封装已经改好，精度和速度都还要在 GPU 上重测。</li>
+                    </ul>
+                    <div class="project-actions">
+                        <a href="https://github.com/LUOaini1213/cuda-fused-layernorm" class="btn btn-sm btn-primary" target="_blank" rel="noopener">GitHub</a>
+                    </div>
+                </div>
+                </details>
+                <details class="project-index-item" id="proj-vllm">
+                    <summary><span class="project-index-title">vllm-sm75-throughput · GTX 1650 上两个并发时 vLLM 为什么慢 10.9 倍</span><span class="project-index-meta">开源 · 推理性能诊断</span></summary>
+                    <div class="project-index-content">
+                    <div class="project-card-header">
+                        <span class="project-year">2026.09</span>
+                        <span class="project-type">开源 · 推理性能诊断</span>
+                    </div>
+
+                    <p class="project-affil">GTX 1650 (sm_75) · T4 换卡对照 · fp16 GEMM</p>
+                    <div class="project-tech">
+                        <span>vLLM</span><span>cuBLAS</span><span>Tensor Core</span><span>归因实验</span>
+                    </div>
+                    <ul class="project-details">
+                        <li><strong>问题</strong>　GTX 1650 上，vLLM 用 fp16 跑 Qwen2.5-0.5B，从一个并发请求变成两个，吞吐从 119.5 掉到 11.0 tok/s（10.9 倍）。表面上什么都可能是原因。</li>
+                        <li><strong>落到哪里</strong>　一个 fp16 矩阵乘就能重现同样的断崖：输入从一行（一个请求）变成两行，折算的权重读取带宽 99.5 → <strong>4.3 GiB/s</strong>（0.04×）。</li>
+                        <li><strong>换卡对照</strong>　T4 同为 sm_75，但保留了 Tensor Core。同一脚本在上面是 106.7 → 88.1 GiB/s（0.83×），三组形状一致。缺 Tensor Core 是目前最可能的解释；两次运行的 PyTorch、CUDA 和驱动版本也不同。</li>
+                        <li><strong>上报</strong>　矩阵乘掉速报到 PyTorch（issue #195716），部署陷阱与告警建议报到 vLLM（issue #54950：--dtype half 在无 Tensor Core 的 Turing 卡上是性能陷阱）。</li>
+                    </ul>
+                    <div class="project-actions">
+                        <a href="https://github.com/LUOaini1213/vllm-sm75-throughput" class="btn btn-sm btn-primary" target="_blank" rel="noopener">GitHub</a>
+                    </div>
+                </div>
+                </details>
+                <details class="project-index-item" id="proj-eda">
+                    <summary><span class="project-index-title">EDA Copilot · OpenROAD 流程问答，口径不清就停下来问人</span><span class="project-index-meta">开源 · 流程问答</span></summary>
+                    <div class="project-index-content">
+                    <div class="project-card-header">
+                        <span class="project-year">2026.09</span>
+                        <span class="project-type">开源 · 流程问答</span>
+                    </div>
+
+                    <p class="project-affil">自己跑通 RTL→GDSII · 1215 块语料都有出处 · 护栏开关对照</p>
+                    <div class="project-tech">
+                        <span>OpenROAD / ORFS</span><span>检索问答</span><span>停问护栏</span><span>QoR</span>
+                    </div>
+                    <ul class="project-details">
+                        <li><strong>语料</strong>　用官方镜像跑通 nangate45/gcd 完整后端流程，把 46 个报告 / 日志 / 逐阶段指标与 31 个脚本和文档切成 1215 块；脚本、日志和报告的出处精确到行，模块文档到小节。</li>
+                        <li><strong>停问护栏</strong>　7 类结构化原因码（双口径歧义、setup/hold 未指明、库外主题…）：12/12 该停的停住、原因码全对；关掉护栏后 12 道全部强行作答，而且都带出处，答错了反而更容易让人相信。</li>
+                        <li><strong>评测</strong>　23 道检索题 Hit@5 为 22/23，BM25 与混合检索打平。35 道题都是我写的，护栏也是照着它们调的；另外 20 道没参与调整的题答对 14 道。从自己跑的报告里读出：setup 时序没有收敛（TNS −7.18 ns / WNS −0.16 ns），修时序的 buffer 已占标准单元面积 18.7%。</li>
+                        <li><strong>边界</strong>　不接大模型，回答就是检索到的原文；示例设计规模、开源 45nm 库、默认参数；读的是数字后端 QoR 报告，不是 fab 良率数据。</li>
+                    </ul>
+                    <div class="project-actions">
+                        <a href="https://github.com/LUOaini1213/eda-copilot" class="btn btn-sm btn-primary" target="_blank" rel="noopener">GitHub</a>
+                    </div>
+                </div>
+                </details>
+                <details class="project-index-item" id="proj-tj2">
+                    <summary><span class="project-index-title">RecAgent · 自己做机器学习实验的 Agent</span><span class="project-index-meta">TechJam Track 2 · 自主 ML Agent</span></summary>
+                    <div class="project-index-content">
+                    <div class="project-card-header">
+                        <span class="project-year">2026.08 – 2026.09</span>
+                        <span class="project-type">TechJam Track 2 · 自主 ML Agent</span>
+                    </div>
+
+                    <p class="project-affil">视频推荐数据集 KuaiRand-Pure · 官方协议计分 · 未入围</p>
+                    <div class="project-tech">
+                        <span>LightGBM</span><span>AutoML</span><span>排序</span><span>LLM 在循环里</span>
+                    </div>
+                    <ul class="project-details">
+                        <li><strong>问题</strong>　赛题要的不是人工调出来的高分模型，而是一个能自己看数据、做特征、训练、评测、复盘的 agent。</li>
+                        <li><strong>结果</strong>　官方测试集上，主指标（GAUC 与 nDCG@5 两项排序指标的平均）0.6015，比官方 FM（因子分解机）基线的 0.5946 高 0.0069；23 轮计分迭代（上限 50）、只用 CPU、实际运行约 3.5 小时（隔夜空闲不计，上限 6 小时）。和本项目复现的 FM（0.5943）比是 +0.0072，95% 区间 +0.0058 到 +0.0086。有一组特征来自数据集自带、没写统计日期的视频统计表，可能和测试期重叠；去掉它，单模型在验证集上对 FM 的领先从 0.0064 降到 0.0026。</li>
+                        <li><strong>谁做了什么</strong>　Claude（经 Claude Code）提出每个假设、写代码、读官方评测结果。我只下过 5 条目标级指令，没改过模型代码；这个计数来自我自己的运行日志。</li>
+                    </ul>
+                    <div class="project-actions">
+                        <a href="https://github.com/LUOaini1213/recagent-techjam2026-track2" class="btn btn-sm btn-primary" target="_blank" rel="noopener">GitHub</a>
+                    </div>
+                </div>
+                </details>
+                <details class="project-index-item" id="proj-tj4">
+                    <summary><span class="project-index-title">ByteSize · 问够了才推荐</span><span class="project-index-meta">TechJam Track 4 · 对话式搜索</span></summary>
+                    <div class="project-index-content">
+                    <div class="project-card-header">
+                        <span class="project-year">2026.08 – 2026.09</span>
+                        <span class="project-type">TechJam Track 4 · 对话式搜索</span>
+                    </div>
+
+                    <p class="project-affil">五万件目录 · 0 token / $0 · 未入围</p>
+                    <div class="project-tech">
+                        <span>停问规则</span><span>后融合排序</span><span>离线</span>
+                    </div>
+                    <ul class="project-details">
+                        <li><strong>问题</strong>　多轮购物对话里，agent 常犯的错是候选商品一少就急着推荐。但候选少不等于信息够：剩下几件可能几乎一样，谁排第一全靠运气。</li>
+                        <li><strong>做什么</strong>　每轮显式判断证据够不够：够就推荐，不够再问一轮。判断依据是对话场景、顾客说过的条件和候选数量；它看不到目标商品，也看不到模拟顾客还没说的条件。10 轮里从第 9 轮起不再多问，也不改排序函数。</li>
+                        <li><strong>结果</strong>　800 条模拟会话上，和关掉三条多问规则的同一个 agent 比，目标商品排第一的会话从 612 条增加到 672 条，进前 10 的比例不变（97.4%），8 组（每组 100 条）全部改善，代价是对话略长（2.71 → 2.90 轮）。在开发时用的 200 条公开会话上，目标商品全部进了前 10。全程 0 token、$0。</li>
+                        <li><strong>边界</strong>　这 800 条会话是自己从同一份商品目录里抽的，目标商品与公开集不重叠；不是官方榜。</li>
+                    </ul>
+                    <div class="project-actions">
+                        <a href="https://github.com/LUOaini1213/track4" class="btn btn-sm btn-primary" target="_blank" rel="noopener">GitHub</a>
+                    </div>
+                </div>
+                </details>
+                <details class="project-index-item" id="proj-counterask">
+                    <summary><span class="project-index-title">Counterask · 回答等于猜的时候，工具反问一句</span><span class="project-index-meta">WebMCP Challenge · 开源</span></summary>
+                    <div class="project-index-content">
+                    <div class="project-card-header">
+                        <span class="project-year">2026.09</span>
+                        <span class="project-type">WebMCP Challenge · 开源</span>
+                    </div>
+
+                    <p class="project-affil">9,901 件真实男装（Amazon Reviews 2023）· 单页无服务器 · 0 token</p>
+                    <div class="project-tech">
+                        <span>WebMCP</span><span>句子解析</span><span>停问规则</span><span>类目树追问</span>
+                    </div>
+                    <ul class="project-details">
+                        <li><strong>做什么</strong>　男装网店页面，用 WebMCP（网页向 AI agent 开放功能的浏览器接口）提供搜索、购物车等工具。匹配的商品太多、再问一个条件就能明显缩小范围时，搜索返回一个问题，而不是一张靠猜排出来的列表；回答问题的工具只在有问题待答时出现。结账表单 agent 能填，下单键只有人能按。整店一页、无服务器、无模型调用。在开启 WebMCP 的 Chrome 152 上手工验证过：11 个常驻工具和结账表单都能被浏览器列出，回答工具随问题出现和消失，结账填好后停在下单键前、什么都没提交。</li>
+                        <li><strong>听懂整句</strong>　agent 转述的是「要一条皮带，别带按扣，不超过 50 美元」，不是搜索框里的两个词：预算、否定、已说明的属性、「随便都行」按固定顺序解析，每个词只读一次。800 句由真实商品记录生成的句子，目标商品进前 10 的比例（Hit@10）：关键词匹配 0.793 → 句子解析 0.999，把「不要」读成「要」的比例从 100% 降到 0（165 句）。但这批句式是和解析器一起写的。换成三个没见过解析器的写手（大模型）另写的句子，测试前的解析器（在自己那 800 句上是 0.993）只有 0.783，70% 的「不要」被读反；修了三轮以后，同一批它也没见过的句子是 <strong>0.916</strong>，读反 25%。还读不懂哪些说法，README 里逐条列出。203 条手写用例加 4,000 句模糊测试进 npm test。</li>
+                        <li><strong>何时该问</strong>　按「预计能排除多少候选」决定问不问：不到 10 个就不问；候选里写明这个属性的不到 45% 也不问，因为没写不等于不符合。另外两条规则（第一名明显领先就不再问、多看一步再选问题）实测没有明显好处，没有采用。</li>
+                        <li><strong>边界与协作</strong>　模拟顾客秒答且只说真话，两套基准都测不出人的耐心和缺失属性的代价；商店只能问商品记录里写了的属性：重建索引后，能识别出材质的商品从 56% 增加到 69%，能识别出版型的仍只有 9%。队友 Cui Zixuan 另写了一版独立实现（counterask 仓 cuizi-rewrite 分支），其中 5 个想法回收进本仓。</li>
+                    </ul>
+                    <div class="project-actions">
+                        <a href="https://luoaini1213.github.io/counterask-webmcp/" class="btn btn-sm btn-primary" target="_blank" rel="noopener">Live</a>
+                        <a href="https://github.com/LUOaini1213/counterask-webmcp" class="btn btn-sm btn-outline" target="_blank" rel="noopener">GitHub</a>
+                    </div>
+                </div>
+                </details>
+                <details class="project-index-item" id="proj-repostguard">
+                    <summary><span class="project-index-title">RepostGuard · 在转发后的图上判 AI 生成，而不是在原图上</span><span class="project-index-meta">开源 · 图像取证</span></summary>
+                    <div class="project-index-content">
+                    <div class="project-card-header">
+                        <span class="project-year">2026.08 – 2026.10</span>
+                        <span class="project-type">开源 · 图像取证</span>
+                    </div>
+
+                    <p class="project-affil">冻结 CLIP + DINOv2 + 取证统计特征 · 纯 CPU · 19 种测试条件</p>
+                    <div class="project-tech">
+                        <span>图像取证</span><span>鲁棒性评测</span><span>自助置信区间</span><span>泄漏对照</span>
+                    </div>
+                    <ul class="project-details">
+                        <li><strong>为什么这么定题</strong>　平台上流转的很少是原图，多半是被压缩、缩小、裁剪过的转发版，只看原图上的分数说明不了实际效果。所以评测直接在转发后的图上打分。</li>
+                        <li><strong>结果</strong>　最近一次封存测试，384 张原图、19 种条件：平均 AUC <strong>0.904</strong>，其中 SID-Set 数据集的新图 0.989，训练时没见过的 StyleGAN-XL 生成器 0.820。</li>
+                        <li><strong>判定策略</strong>　三档：疑似 AI、需要人看、信号低。192 张真图没有一张被误标（单侧 95% 上界 1.55%）；按每张图 19 个版本计，87.2% 交给人看，AI 图里 15.0% 不用人看就能标出（SID-Set 29.2%，StyleGAN-XL 0.8%）。策略偏保守，单靠它覆盖不多。</li>
+                        <li><strong>选模型</strong>　8 个新分类头按事先定好的门槛评测，没有一个通过，默认仍用原来的。</li>
+                        <li><strong>边界</strong>　测试规模小，真图来源和生成器都少。部分训练数据是 CC-BY-NC-SA-4.0，发布的分类头只用于非商业研究。<strong>照 TikTok TechJam Track 5 的赛题自己做的项目，没有提交 Devpost，不是参赛作品、不主张任何名次。</strong></li>
+                    </ul>
+                    <div class="project-actions">
+                        <a href="https://github.com/LUOaini1213/tiktok-techjam-2026-track5" class="btn btn-sm btn-primary" target="_blank" rel="noopener">GitHub</a>
+                    </div>
+                </div>
+                </details>
+                <details class="project-index-item" id="proj-my-ask">
+                    <summary><span class="project-index-title">malaysia-auto-ask · 马来西亚汽车登记，从官方文件到可查询</span><span class="project-index-meta">开源 · 问数</span></summary>
+                    <div class="project-index-content">
+                    <div class="project-card-header">
+                        <span class="project-year">2026.08 – 2026.09</span>
+                        <span class="project-type">开源 · 问数</span>
+                    </div>
+
+                    <p class="project-affil">143.7 万条官方记录 · Hive 汇总，Python 复算，MySQL 查询 · 合成演示单独放</p>
+                    <div class="project-tech">
+                        <span>SQL</span><span>血缘</span><span>HITL</span><span>Eval</span>
+                    </div>
+                    <ul class="project-details">
+                        <li><strong>数据</strong>　<strong>1,436,804</strong> 条官方汽车登记（2025 年 1 月至 2026 年 8 月），经 Python 校验和单节点 HDFS / Hive / YARN 作业，汇成 1,536 项。</li>
+                        <li><strong>核对</strong>　Hive 汇总与独立的 Python 复算在 1,536 项上全部一致，导入 MySQL 后逐项核对也一致；130 项查询核对通过，CI 会重跑 MySQL 这一步。</li>
+                        <li><strong>查询</strong>　只读接口和本地网页用固定的参数化 SQL 从 MySQL 8.4 读汇总，每个答案都带口径说明和来源版本。</li>
+                        <li><strong>问数演示</strong>　用的是合成数据。没说清批发（TIV）还是上牌，或问到库里没有的年份，就停下来问人。自写 30 题：该出数的 22 题全对，8 题停问。</li>
+                        <li><strong>边界</strong>　Hive / YARN 是单节点上的一次性运行；MySQL 存的是汇总，不是原始记录。官方后来修订了文件，12 月 23 日重建比这份快照多 769 条。</li>
+                    </ul>
+                    <div class="project-highlight">
+                        <span class="highlight-label">本地跑</span>
+                        <span>python scripts/serve.py --demo　合成数据演示，只用标准库</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://github.com/LUOaini1213/malaysia-auto-ask" class="btn btn-sm btn-primary" target="_blank" rel="noopener">GitHub</a>
+                    </div>
+                </div>
+                </details>
+                <details class="project-index-item" id="proj-lpmip">
+                    <summary><span class="project-index-title">LP / MIP 从零实现 · 建模写法有多重要</span><span class="project-index-meta">开源 · 运筹优化</span></summary>
+                    <div class="project-index-content">
+                    <div class="project-card-header">
+                        <span class="project-year">2026.09</span>
+                        <span class="project-type">开源 · 运筹优化</span>
+                    </div>
+
+                    <p class="project-affil">两阶段单纯形 + 分支定界 + Gomory 割 · 逐实例与开源求解器 HiGHS 交叉验证 · 58 测试</p>
+                    <div class="project-tech">
+                        <span>线性规划</span><span>整数规划</span><span>单纯形</span><span>割平面</span>
+                    </div>
+                    <ul class="project-details">
+                        <li><strong>主要结论</strong>　同一个「给定时刻表求最少车辆数」问题，两种写法。一种决定每个班次之后接哪个班次，约束矩阵<strong>全幺模</strong>，线性松弛的解天然是整数，分支定界<strong>只用 1 个节点</strong>；另一种给车编号、逐个班次指定由哪辆车跑，答案一样（都是 3 辆），但松弛下界从 3.0 掉到 <strong>1.0</strong>，4 到 6 个班次就要探 <strong>21–31 个节点</strong>。<strong>求解器没变，差别全在写法。</strong></li>
+                        <li><strong>big-M 该取多大</strong>　另一个问题：带固定成本的生产计划，用「产量 ≤ M × 是否开工」表示不开工就没有产量。M 从 10000 收紧到每种产品自己的产能上限，松弛界 1086.54 → <strong>970.51</strong>、节点数 19 → <strong>5</strong>，最优值 953 不变。</li>
+                        <li><strong>教科书警告是真的</strong>　Beale 1955 的退化例子上，Dantzig 主元规则<strong>循环、203 步仍未终止</strong>；Bland 规则 <strong>9 步</strong>收敛。默认配置做成「Dantzig + 迭代上限，撞上限自动重启 Bland」，并用测试锁住这个行为。Klee–Minty 立方体上 Dantzig 的迭代数正好是 2ⁿ−1（n=3..7 为 7 / 15 / 31 / 63 / 127），一步不差。</li>
+                        <li><strong>割平面有用，但不是每次都划算</strong>　四个背包问题里，三个加割后节点数从 17/27/35 降到 1；<strong>12 件物品的那个是反例</strong>：上界收紧了（163.44 → 160.33），节点数反而从 29 涨到 <strong>31</strong>。割的有效性靠枚举检查：8、10、12 件物品的背包一共 <strong>5,376 个 0/1 点</strong>，没有一个可行解被切掉。</li>
+                        <li><strong>边界</strong>　<strong>2026 年 9 月写的个人项目，和工作、课程无关。</strong>算例都很小，最大的是 80×120 稠密 LP、14 件物品的背包和 8 个班次的多场站车辆调度；用的是稠密单纯形表，规模一大就吃力；<strong>列生成没有实现</strong>，那才是解大规模车辆调度的主流做法。80×120 的 LP 耗时是 HiGHS 的 43.5 倍（单机实测），只有最小的两个 LP 比它快。</li>
+                    </ul>
+                    <div class="project-actions">
+                        <a href="https://github.com/LUOaini1213/lp-mip-from-scratch" class="btn btn-sm btn-primary" target="_blank" rel="noopener">GitHub</a>
+                    </div>
+                </div>
+                </details>
+                <details class="project-index-item" id="proj-campusbus">
+                    <summary><span class="project-index-title">校园班车分时路由 · 二叉堆在多大的图上才划算</span><span class="project-index-meta">开源 · 分时路由</span></summary>
+                    <div class="project-index-content">
+                    <div class="project-card-header">
+                        <span class="project-year">2026.09</span>
+                        <span class="project-type">开源 · 分时路由</span>
+                    </div>
+
+                    <p class="project-affil">23 节点 / 58 有向边动态图 · 四求解器 600 组交叉验证 · 43 测试</p>
+                    <div class="project-tech">
+                        <span>分时最短路</span><span>交叉验证</span><span>尾延迟</span><span>地图匹配</span>
+                    </div>
+                    <ul class="project-details">
+                        <li><strong>正确性不靠单个求解器</strong>　二叉堆 Dijkstra、A*、标签修正、穷举枚举四条路跑 <strong>600</strong> 组交叉验证，答案全一致；和普通 Dijkstra 比，A* 少展开 42.48%，上界剪枝（单独测）少展开 20.41%，都是<strong>600/600</strong> 无损最优。穷举是唯一独立的参照：另外三个求解器依赖同一个假设，在专门构造的非 FIFO（晚出发反而早到）路网上<strong>一起错了 38 分钟</strong>。</li>
+                        <li><strong>隔离变量再下结论</strong>　二叉堆 Dijkstra 是 O((|E|+|V|) log|V|)，线性扫描是 O(|E|+|V|²)，但在 23 节点的主网上<strong>看不出差别</strong>（平均只展开 12 个节点）。所以换到程序生成的网格路网上，只比「堆」这一项：100 个节点时，堆版速度约是线性扫描的 <strong>1.6 倍</strong>，4,900 个节点时约 <strong>17 倍</strong>。</li>
+                        <li><strong>响应时间必须连测法一起讲</strong>　HTTP p99（一台 Windows 电脑，每种配置跑一次）：1 个客户端 <strong>0.56 ms</strong>，16 个复用连接的客户端 25.6 ms，16 个每次新建连接的客户端 18.2 ms。服务默认的 listen backlog 只有 5，那时最后一项是 <strong>509 ms</strong>：装不下的连接要隔一会儿重试。p50 看不出来（同一次运行只有 4.23 ms）。求解本身 p99 是 0.035 ms。</li>
+                        <li><strong>车队规模不是连续量</strong>　它是天花板函数 ceil((环线运行时间+折返)/发车间隔)，一级一级掉：早高峰环线 26.81 min、间隔 4 min、折返 3 min → 8 辆，<strong>少一辆需要环线运行时间降 6.75%</strong>（降到 25 min），只降 6% 一辆不少。「行程时间降 x%」和「少几辆车」是两件事。</li>
+                        <li><strong>边界</strong>　<strong>这是 2026 年 9 月重建的实现，不是 2024 年那次课程实践的原件</strong>；原始北斗轨迹与代码没留档，当年的结果无法在这里复现。路网与速度历史都是<strong>合成的</strong>，不是真实观测。重建的是方法：算法和检验都是能直接运行的代码，README 里的主要数字由脚本对照存档结果核对。</li>
+                    </ul>
+                    <div class="project-actions">
+                        <a href="https://github.com/LUOaini1213/campus-bus-routing" class="btn btn-sm btn-primary" target="_blank" rel="noopener">GitHub</a>
+                    </div>
+                </div>
+                </details>
+                <details class="project-index-item" id="proj-ce5001">
+                    <summary><span class="project-index-title">洪水下的多模式路网：DEM、SUMO 与 LLM 代理</span><span class="project-index-meta">NUS · CE5001 课设</span></summary>
+                    <div class="project-index-content">
+                    <div class="project-card-header">
+                        <span class="project-year">2026</span>
+                        <span class="project-type">NUS · CE5001 课设</span>
+                    </div>
+
+                    <p class="project-affil">课程设计 · 有报告 PDF</p>
+                    <div class="project-tech">
+                        <span>SUMO</span><span>LLM</span><span>评测</span>
+                    </div>
+                    <ul class="project-details">
+                        <li><strong>情境</strong>　洪水时公交和私家车该怎么绕行。路网、出行需求和淹没数据原本各自独立；也不清楚简单规则够不够用、要不要上大模型，密集城区和稀疏路网的答案是否一样。</li>
+                        <li><strong>任务</strong>　做成可对照的评估管线：地形、路网、需求和淹没接到一起；公交和私家车放在同一个仿真里、分开统计；用实验决定规则够不够、何时上模型。</li>
+                        <li><strong>行动</strong>　Python 约 3500 行 / 10 个模块。五种方案（不改道、规则、按司机类型区分的规则、本地小模型、云端大模型）× 8 种条件（两个片区、两种洪水位、有无导航）× 同一组 5 个随机种子，共 <strong>200</strong> 次仿真。公交数据含全岛 <strong>793</strong> 个线路方向、<strong>5201</strong> 个站点，每个片区约 50 条线路进入仿真。</li>
+                        <li><strong>结果</strong>　在 Marina 片区、洪水位 2.5 m、车辆没有导航时，按规则改道的韧性损失指标 RTA 比不改道低 <strong>62.2%</strong>（5 个随机种子平均）。这是 8 种条件里最好的一种，其余从低 31% 到高 22% 不等；本地和云端两种模型方案最多低 11.5%。这批归档运行的改道触发条件有一处单位错误，更正说明在报告开头。</li>
+                    </ul>
+                    <div class="project-actions">
+                        <a href="files/CE5001_report.pdf" class="btn btn-sm btn-primary" target="_blank" rel="noopener">报告 PDF</a>
+                    </div>
+                </div>
+                </details>
+                <details class="project-index-item" id="proj-aye">
+                    <summary><span class="project-index-title">AYE 交织瓶颈：计数、仿真、匝道控制</span><span class="project-index-meta">NUS · CE5203 小组</span></summary>
+                    <div class="project-index-content">
+                    <div class="project-card-header">
+                        <span class="project-year">2026</span>
+                        <span class="project-type">NUS · CE5203 小组</span>
+                    </div>
+
+                    <p class="project-affil">四人小组课设，我做视频计数和 SUMO 仿真 · 公开仓库</p>
+                    <div class="project-tech">
+                        <span>YOLOv11</span><span>SUMO</span>
+                    </div>
+                    <ul class="project-details">
+                        <li>情境：新加坡亚逸拉惹高速公路（AYE）西向 9 号到 11 号出口之间，进出车流交织，高峰拥堵。任务：用实测标定仿真，比较可变限速、匝道控制和两者组合。</li>
+                        <li>行动：高峰 <strong>43</strong> 分钟、平峰 <strong>60</strong> 分钟视频计数，<strong>4</strong> 个测点；SUMO 7 节点 6 边；<strong>12</strong> 组实验。交织段平均流量约 <strong>5,060</strong> veh/h（计数程序修正前的结果，没有重数）。</li>
+                        <li>结果：用 6 个随机种子重跑，只看建模路段，匝道控制在每个种子上时间损失都最低（高峰比不控制低 48% 到 55%）。把入口外被拦车辆的延误也算进来，匝道控制高峰 6 次有 5 次、平峰 6 次全部比不控制更差，其他策略也没有一种在每个种子上都更好。原课程报告里网络总时间损失降 <strong>22.7%</strong> 的结果，重跑没有复现。</li>
+                    </ul>
+                    <div class="project-actions">
+                        <a href="https://github.com/LUOaini1213/ce5203-aye-weaving" class="btn btn-sm btn-primary" target="_blank" rel="noopener">GitHub</a>
+                    </div>
+                </div>
+                </details>
+                <details class="project-index-item" id="proj-llm">
+                    <summary><span class="project-index-title">交通协调：模型只做批 / 不批</span><span class="project-index-meta">NUS · CE5212 课程</span></summary>
+                    <div class="project-index-content">
+                    <div class="project-card-header">
+                        <span class="project-year">2026</span>
+                        <span class="project-type">NUS · CE5212 课程</span>
+                    </div>
+
+                    <p class="project-affil">课程项目 · 部分代码和一次运行的决策日志公开，调用模型审批的程序未公开</p>
+                    <div class="project-tech">
+                        <span>LLM</span><span>SUMO</span>
+                    </div>
+                    <ul class="project-details">
+                        <li>情境：让本地小模型直接写仿真控制指令，它照抄提示词里的占位文字，指令不起作用。任务：规则先提出动作，模型只批或不批。</li>
+                        <li>行动：SUMO 路网覆盖约 <strong>11.7 × 8.6</strong> km，用 <strong>2,874</strong> 条实测车速标定；<strong>645</strong> 名通勤者从出发到抵达全程仿真，分时间敏感、价格敏感、信息不足三类。</li>
+                        <li>结果：仿真里每分钟检查一次，共 180 次，<strong>137</strong> 次（<strong>76%</strong>）没有要审批的动作，不调用模型；其余 <strong>43</strong> 次都是站点信息屏广播，模型全部批准。它没挡下过任何动作，所以这次运行只说明多数时候用不上模型，看不出它的判断好不好。课程仿真，不是实际运营数据。</li>
+                    </ul>
+                    <div class="project-actions">
+                        <a href="https://github.com/LUOaini1213/ce5212-llm-coordinator" class="btn btn-sm btn-primary" target="_blank" rel="noopener">GitHub</a>
+                    </div>
+                </div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">技能</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>产品</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">PRD / 验收</span>
+                        <span class="skill-tag">Axure</span>
+                        <span class="skill-tag">VOC / 画像</span>
+                        <span class="skill-tag">门禁与评测</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Agent</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">工具算数 / 人确认</span>
+                        <span class="skill-tag">Grok Build · Claude</span>
+                        <span class="skill-tag">DeepSeek API</span>
+                        <span class="skill-tag">白名单 SQL</span>
+                        <span class="skill-tag">口径 / 表级血缘</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>现场与供应链</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">采购单 / 供应商跟踪</span>
+                        <span class="skill-tag">Outlook 邮件取数</span>
+                        <span class="skill-tag">报关协同</span>
+                        <span class="skill-tag">Rhino（基础）</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>工程背景</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">SUMO / TraCI</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">机器学习（NUS 课程）</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="campus" class="section">
+        <div class="container">
+            <h2 class="section-title">校园</h2>
+            <div class="campus-grid" style="grid-template-columns:1fr;">
+                <div class="campus-card">
+                    <div class="campus-icon">🏛️</div>
+                    <h3>班级团支部书记</h3>
+                    <span class="campus-date">2024.09 – 2025.06</span>
+                    <p>组织主题团日和志愿服务，帮同学对接就业资源。获校优秀团员。本科其余学生工作从略。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">联系</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span class="contact-icon">📧</span>
+                        <div>
+                            <strong>Email</strong>
+                            <a href="mailto:e1576499@u.nus.edu">e1576499@u.nus.edu</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📞</span>
+                        <div>
+                            <strong>电话</strong>
+                            <a href="tel:+6580848140">+65 8084 8140</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📍</span>
+                        <div>
+                            <strong>地点</strong>
+                            <span>新加坡</span>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">🐙</span>
+                        <div>
+                            <strong>GitHub</strong>
+                            <a href="https://github.com/LUOaini1213" target="_blank" rel="noopener">github.com/LUOaini1213</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📄</span>
+                        <div>
+                            <strong>简历</strong>
+                            <a href="mailto:wenjiluo7@gmail.com">发邮件索取</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-status">
+                    <div class="status-card">
+                        <span class="status-dot"></span>
+                        <p>做法是一贯的：程序算数、人确认、评测能复跑。<br>
+                        欢迎就 Agent、评测与工程流程的话题交流。<br>
+                        <span class="status-meta">NUS 2027.01 毕业 · 现居新加坡</span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <button class="back-to-top" id="backToTop" aria-label="返回顶部" title="返回顶部" tabindex="-1">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M7.41 15.41L12 10.83l4.59 4.58L18 14l-6-6-6 6z" fill="currentColor"/></svg>
+    </button>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 罗文杰 (Wenjie Luo)</p>
+            <p class="footer-sub">NUS · AI 产品 · 项目展示更新于 2026-12-24</p>
+            <p class="footer-sub"><a href="en.html">English</a> · <a href="mailto:e1576499@u.nus.edu">Email</a></p>
+        </div>
+    </footer>
+
+    <script>
+        const themeToggle = document.getElementById('themeToggle');
+        let stored;
+        try { stored = localStorage.getItem('theme'); } catch (_) { /* Storage may be disabled. */ }
+        if (stored === 'dark' || (!stored && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.setAttribute('data-theme', 'dark');
+        }
+        themeToggle.addEventListener('click', () => {
+            const current = document.documentElement.getAttribute('data-theme');
+            const next = current === 'dark' ? 'light' : 'dark';
+            document.documentElement.setAttribute('data-theme', next);
+            try { localStorage.setItem('theme', next); } catch (_) { /* Theme still changes without storage. */ }
+        });
+
+        const navToggle = document.querySelector('.nav-toggle');
+        const navLinks = document.querySelector('.nav-links');
+        navToggle.addEventListener('click', () => {
+            const isOpen = navLinks.classList.toggle('active');
+            navToggle.classList.toggle('active');
+            navToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        });
+
+        const languageLinks = Array.from(document.querySelectorAll('.nav-lang, .footer-sub a'))
+            .filter(link => /^(index|en)\.html$/.test(link.getAttribute('href')))
+            .map(link => ({ link, page: link.getAttribute('href') }));
+        function syncLanguageLinks() {
+            languageLinks.forEach(({ link, page }) => link.setAttribute('href', page + window.location.hash));
+        }
+        window.addEventListener('hashchange', syncLanguageLinks);
+        syncLanguageLinks();
+
+        function revealProject(target) {
+            if (target instanceof HTMLDetailsElement) target.open = true;
+            for (let parent = target.parentElement; parent; parent = parent.parentElement) {
+                if (parent instanceof HTMLDetailsElement) parent.open = true;
+            }
+        }
+        function revealProjectHash() {
+            let id;
+            try { id = decodeURIComponent(window.location.hash.slice(1)); }
+            catch { return; }
+            const target = document.getElementById(id);
+            if (!target) return;
+            revealProject(target);
+            target.scrollIntoView({ behavior: 'instant', block: 'start' });
+        }
+        window.addEventListener('hashchange', revealProjectHash);
+        revealProjectHash();
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                const href = this.getAttribute('href');
+                if (!href || href === '#') return;
+                const target = document.getElementById(decodeURIComponent(href.slice(1)));
+                if (target) {
+                    e.preventDefault();
+                    revealProject(target);
+                    history.pushState(null, '', href);
+                    syncLanguageLinks();
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    navLinks.classList.remove('active');
+                    navToggle.classList.remove('active');
+                    navToggle.setAttribute('aria-expanded', 'false');
+                }
+            });
+        });
+
+        const navbar = document.querySelector('.navbar');
+        const sectionIds = ['about', 'insights', 'education', 'experience', 'cases', 'projects', 'contact'];
+        const navAnchors = Array.from(document.querySelectorAll('.nav-links a[href^="#"]'));
+
+        function updateNavActive() {
+            if (window.scrollY > 50) navbar.classList.add('scrolled');
+            else navbar.classList.remove('scrolled');
+
+            let current = '';
+            const offset = 120;
+            for (const id of sectionIds) {
+                const el = document.getElementById(id);
+                if (el && el.getBoundingClientRect().top - offset <= 0) current = id;
+            }
+            navAnchors.forEach(a => {
+                const href = a.getAttribute('href');
+                a.classList.toggle('active', href === '#' + current);
+            });
+        }
+        window.addEventListener('scroll', updateNavActive, { passive: true });
+        updateNavActive();
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) entry.target.classList.add('visible');
+            });
+        }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+        document.querySelectorAll('.project-card, .blog-card, .campus-card, .timeline-item, .skill-category, .metric-item, .pillar-card, .deliver-card, .exp-integrated').forEach(el => {
+            el.classList.add('fade-in');
+            observer.observe(el);
+        });
+
+        const backToTop = document.getElementById('backToTop');
+        let ticking = false;
+        window.addEventListener('scroll', () => {
+            if (!ticking) {
+                requestAnimationFrame(() => {
+                    if (window.scrollY > 500) {
+                        backToTop.classList.add('visible');
+                        backToTop.setAttribute('tabindex', '0');
+                    } else {
+                        backToTop.classList.remove('visible');
+                        backToTop.setAttribute('tabindex', '-1');
+                    }
+                    ticking = false;
+                });
+                ticking = true;
+            }
+        }, { passive: true });
+        backToTop.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+</body>
+</html>

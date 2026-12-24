@@ -1,0 +1,1043 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Wenjie Luo · NUS MSc Civil Engineering. An all-round engineer: civil and transport, AI tools and products, data and logistics. Programs compute the numbers and a person confirms the key step. Most of it is open source.">
+    <meta name="author" content="Wenjie Luo">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#2a78d6">
+    <link rel="canonical" href="https://luoaini1213.github.io/en.html">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="alternate" hreflang="zh-CN" href="https://luoaini1213.github.io">
+    <link rel="alternate" hreflang="en" href="https://luoaini1213.github.io/en.html">
+    <title>Wenjie Luo — All-round Engineer</title>
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Wenjie Luo — All-round Engineer">
+    <meta property="og:description" content="Civil and transport, AI tools and products, data and logistics. Programs compute the numbers, a person confirms the key step, and most evaluations can be rerun.">
+    <meta property="og:url" content="https://luoaini1213.github.io/en.html">
+    <meta property="og:image" content="https://luoaini1213.github.io/images/og-preview.jpg">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:site_name" content="Wenjie Luo">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Wenjie Luo — All-round Engineer">
+    <meta name="twitter:description" content="Civil and transport, AI tools and products, data and logistics. Programs compute the numbers, a person confirms the key step, and most evaluations can be rerun.">
+    <meta name="twitter:image" content="https://luoaini1213.github.io/images/og-preview.jpg">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to content</a>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo"><span class="logo-mark" aria-hidden="true"></span>Wenjie Luo</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#insights">Views</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#cases">Cases</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="index.html" class="nav-lang" hreflang="zh-CN" title="中文版">中文</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+                <svg class="sun-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M12 7a5 5 0 100 10 5 5 0 000-10zM12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+                <svg class="moon-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" fill="currentColor"/></svg>
+            </button>
+            <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-copy">
+                <p class="hero-kicker">All-round Engineer</p>
+                <div class="hero-id">
+                    <div class="hero-avatar">
+                        <img src="images/avatar.jpg" alt="Wenjie Luo" width="72" height="72" onerror="var fb=this.parentElement.querySelector('.avatar-fallback');if(fb){this.style.display='none';fb.style.display='flex';}">
+                        <div class="avatar-fallback" style="display:none;">WL</div>
+                    </div>
+                    <div>
+                        <h1 class="hero-name">Wenjie Luo</h1>
+                        <p class="hero-name-en">罗文杰</p>
+                    </div>
+                </div>
+                <p class="hero-tagline">
+                    NUS MSc Civil Engineering · civil and transport, AI tools and products, data and logistics<br>
+                    Reliable agents: LLM orchestration × deterministic tools × HITL × eval
+                </p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">Selected projects</a>
+                    <a href="resumes/" class="btn btn-outline">Projects by field</a>
+                </div>
+                <p class="hero-cta-note">Grad. Jan 2027 · Singapore</p>
+                <div class="hero-social">
+                    <a href="https://github.com/LUOaini1213" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub">
+                        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" fill="currentColor"/></svg>
+                    </a>
+                    <a href="mailto:e1576499@u.nus.edu" title="Email" aria-label="Email">
+                        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" fill="currentColor"/></svg>
+                    </a>
+                    <a href="#contact" title="Contact" aria-label="Jump to contact">
+                        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z" fill="currentColor"/></svg>
+                    </a>
+                </div>
+            </div>
+
+            <aside class="hero-console" aria-label="Checkable workbench preview">
+                <div class="console-banner">
+                    <span class="mode-pill">Every number has a source</span>
+                    Workbench preview · not a live product
+                </div>
+                <div class="tiles">
+                    <div class="tile">
+                        <div class="lbl">Packing evals</div>
+                        <div class="val">128</div>
+                        <div class="sub">16 cargo lists × 8 rounds; the cargo fits in 71</div>
+                    </div>
+                    <div class="tile">
+                        <div class="lbl">Stops to ask</div>
+                        <div class="val">12<span class="val-split">/12</span></div>
+                        <div class="sub">EDA Copilot · stopped on all 12 of my own test questions it should not answer</div>
+                    </div>
+                    <div class="tile">
+                        <div class="lbl">Paired evals</div>
+                        <div class="val">200</div>
+                        <div class="sub">CE5001 · flood simulations, rules vs models</div>
+                    </div>
+                    <div class="tile">
+                        <div class="lbl">No model call needed</div>
+                        <div class="val">76<span class="val-split">%</span></div>
+                        <div class="sub">CE5212 · 137 of 180 checks</div>
+                    </div>
+                </div>
+                <div class="console-chat">
+                    <div class="msg user">How many containers? Are the coordinates right?</div>
+                    <div class="msg bot">
+                        <div class="bot-head"><span class="dot"></span> Civil Buddy</div>
+                        <div class="route-badges"><span>tool · packing</span><span>human confirmation · HITL</span></div>
+                        <p>Read the question → pick a tool → a program works out the crates and suggests a container count → a person confirms → actual count and coordinates. The numbers come from the packing engine, not from the model.</p>
+                        <div class="cites">
+                            <a class="cite" href="https://github.com/LUOaini1213/civil-buddy" target="_blank" rel="noopener">
+                                <span class="c-head"><span class="code">civil-buddy</span> 66 job roles · human confirmation · 128 eval runs</span>
+                            </a>
+                            <a class="cite" href="https://github.com/LUOaini1213/civil-buddy/tree/main/docs/eval/fanout16x8-2026-09-02" target="_blank" rel="noopener">
+                                <span class="c-head"><span class="code">fanout16x8</span> record of the 128 packing runs</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </header>
+
+    <section id="about" class="section">
+        <div class="container" id="main-content">
+            <h2 class="section-title">About</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>
+                        I am <strong>Wenjie Luo</strong>, an MSc student in Civil Engineering (Transport) at the
+                        <strong>National University of Singapore</strong>. Expected graduation: <strong>January 2027</strong>.
+                        I build <strong>agentic AI products</strong> for complex workflows: the model routes, tools compute, humans confirm, evals rerun.
+                    </p>
+                    <p>
+                        I work as a <strong>project engineer (intern)</strong> at Far East Facade in Singapore:
+                        on a government office building façade mock-up project, nearly <strong>100</strong> purchase orders, <strong>12</strong> material categories and <strong>14</strong> suppliers in China; <strong>10+</strong> containers through loading, customs and arrival; site progress.
+                        In the open-source repos,
+                        <a href="https://github.com/LUOaini1213/civil-buddy" target="_blank" rel="noopener">Civil Buddy</a>
+                        is the main product: a civil-engineering workbench covering 66 job roles.
+                        For packing, a program works out the crates and suggests a container count; once a person confirms, it computes the actual count and where each crate goes.
+                        It is <strong>not in production use</strong>.
+                    </p>
+                    <p>
+                        At Chery I did competitive win/loss and voice-of-customer (VOC) analysis; at Caixun I wrote PRDs with acceptance criteria.
+                        Months on site made one rule clearer: for people to trust an agent, the steps a person must confirm belong in the product from the start, not bolted on afterwards.
+                    </p>
+                    <div class="about-quick-facts">
+                        <div class="fact"><span class="fact-icon">📍</span><span>Singapore</span></div>
+                        <div class="fact"><span class="fact-icon">🎓</span><span>NUS MSc · Jan 2027</span></div>
+                        <div class="fact"><span class="fact-icon">🏗️</span><span>Far East · project engineer</span></div>
+                        <div class="fact"><span class="fact-icon">🧩</span><span>Agents · human-in-the-loop (HITL) · Eval</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="insights" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">How I judge</h2>
+            <p class="section-lead">Four judgments from the work.</p>
+            <div class="blog-grid insights-grid">
+                <a href="#proj-packing" class="blog-card insight-card">
+                    <div class="blog-card-date">Packing</div>
+                    <h3>Hard numbers belong to programs</h3>
+                    <p>Coordinates, container counts, and bid eligibility cannot be free-written by a model. Human confirmation and side-by-side evaluation do the checking, not a bigger model.</p>
+                    <div class="blog-card-tags"><span>HITL</span><span>Eval</span></div>
+                    <span class="insight-link">Civil Buddy →</span>
+                </a>
+                <a href="#proj-llm" class="blog-card insight-card">
+                    <div class="blog-card-date">CE5212 · course lab</div>
+                    <h3>In real time, rules first, then the model</h3>
+                    <p>Rules propose; the model only says yes or no. Asked to write control commands itself, it had copied placeholder text and nothing happened. As an approver it was not needed in 137 of the 180 checks (76%) of one course run; it approved the other 43, so how well it gatekeeps is still untested.</p>
+                    <div class="blog-card-tags"><span>LLM</span><span>Approve</span></div>
+                    <span class="insight-link">See the lab →</span>
+                </a>
+                <a href="#proj-ce5001" class="blog-card insight-card">
+                    <div class="blog-card-date">CE5001</div>
+                    <h3>GPS rerouting is often already enough</h3>
+                    <p>In the flood simulations of two districts, letting vehicles reroute on live travel times cut resilience loss (how far and how long average speed stays below normal) by 57% to 77%. With a rule or a model added on top, the result ranged from 11% lower to 22% higher, with no consistent gain.</p>
+                    <div class="blog-card-tags"><span>Live rerouting</span><span>Resilience</span></div>
+                    <span class="insight-link">See the study →</span>
+                </a>
+                <a href="#proj-my-ask" class="blog-card insight-card">
+                    <div class="blog-card-date">Data Q&amp;A</div>
+                    <h3>Stop when the metric is unclear; every number must trace back to a table</h3>
+                    <p>Asked for “sales”, it asks back: wholesale (TIV) or registrations? Every number carries its definition and source table. Questions about definitions use keyword matching, not a vector database: enough here, and explainable.</p>
+                    <div class="blog-card-tags"><span>SQL</span><span>lineage</span></div>
+                    <span class="insight-link">malaysia-auto-ask →</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="section">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <span class="timeline-date">2025.08 – 2027.01</span>
+                            <span class="timeline-badge">In progress</span>
+                        </div>
+                        <h3>National University of Singapore</h3>
+                        <p class="timeline-degree">MSc Civil Engineering · Transport</p>
+                        <p class="timeline-meta">Transport engineering programme; the AI coursework was taken within it.</p>
+                        <p class="exp-summary" style="margin:0.75rem 0 0.5rem">
+                            Coursework: <strong>CEE5901QA</strong> ML Foundations, <strong>CEE5901QB</strong> Advanced AI for CEE; plus traffic planning and ITS simulation.
+                        </p>
+                        <div class="timeline-courses">
+                            <span class="course-tag">CEE5901QA · ML Foundations</span>
+                            <span class="course-tag">CEE5901QB · Advanced AI for CEE</span>
+                            <span class="course-tag">Traffic flow &amp; control</span>
+                            <span class="course-tag">ITS &amp; simulation</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <span class="timeline-date">2021.09 – 2025.06</span>
+                        </div>
+                        <h3>Chang’an University</h3>
+                        <p class="timeline-degree">BEng Transportation · Outstanding Engineer class</p>
+                        <p class="timeline-meta">3rd of 22 in the major by weighted average over the first five semesters</p>
+                        <p class="exp-summary" style="margin:0.5rem 0 0">Courses: Calculus I 93, university computing 90, Python. Class Youth League secretary, Sep 2024 – Jun 2025.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Experience</h2>
+            <p class="section-lead">Material lists, supplier tests, transport and site progress — the repetitive copying is scripted away.</p>
+
+            <article class="exp-integrated" id="exp-fareast">
+                <header class="exp-integrated-header">
+                    <div class="timeline-header">
+                        <span class="timeline-date">2026.06 – Present</span>
+                        <span class="timeline-badge badge-eng">Project engineer</span>
+                        <span class="timeline-badge badge-live">Singapore · on site</span>
+                    </div>
+                    <h3>Far East Facade (Singapore) <span class="text-muted">| Project engineer (intern)</span></h3>
+                    <p class="timeline-degree">Semiconductor fab façade project · also an LTA building</p>
+                    <ul class="exp-list">
+                        <li><strong>Materials and suppliers:</strong> on a government office building façade mock-up project, track nearly 100 purchase orders, 12 material categories, 14 suppliers in China and subcontractors in Singapore and Malaysia; coordinate loading lists, customs documents and arrival plans for 10+ containers (China → Singapore / Malaysia), and align delivery and installation milestones in weekly project meetings.</li>
+                        <li><strong>Site progress:</strong> tracked installation progress and quality; supported weekly meetings and subcontractor coordination.</li>
+                        <li><strong>Mail tool:</strong> Python pulls shipment and test mail, extracts arrival and inspection fields, replaces hand copying.</li>
+                    </ul>
+                    <div class="exp-tags">
+                        <span>Purchase orders</span><span>Containers &amp; customs</span><span>Python</span>
+                        <span>Weekly meetings</span>
+                    </div>
+                </header>
+            </article>
+
+            <h3 class="exp-subheading">Internships</h3>
+            <div class="timeline timeline-compact">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <span class="timeline-date">2026.05 – 2026.06</span>
+                            <span class="timeline-badge badge-pm">Product</span>
+                        </div>
+                        <h3>Chery International <span class="text-muted">| Product Intern</span></h3>
+                        <ul class="exp-list">
+                            <li><strong>Competitive &amp; VOC:</strong> win/loss, styling comparison, complaint mining; 15 personas and 5 VOC reports for product definition and refresh.</li>
+                            <li><strong>Regional sales:</strong> bubble charts by length / price / registrations to track target-market trends.</li>
+                            <li><strong>KD localization:</strong> Gantt for production, logistics, and compliance nodes on the critical path.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <span class="timeline-date">2025.06.02 – 2025.08.04</span>
+                            <span class="timeline-badge badge-pm">Product</span>
+                        </div>
+                        <h3>Caixun Technology <span class="text-muted">| Product Intern</span></h3>
+                        <ul class="exp-list">
+                            <li>Moved a hard-to-find prize-draw entry point from the bottom of the page to a side pop-up to improve visibility; documented requirements, designed interaction prototypes, and tracked development and functional testing.</li>
+                            <li>Independently wrote 3 PRDs and created Axure prototypes for 5 core pages; the proposals were accepted and scheduled for development. Tracked defect fixes and retesting, helping resolve more than 10 issues.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <span class="timeline-date">2024.12 – 2025.04</span>
+                            <span class="timeline-badge badge-supply">Supply chain</span>
+                        </div>
+                        <h3>Expeditors (Guangzhou) <span class="text-muted">| Agent - Customs Brokerage, Intern</span></h3>
+                        <ul class="exp-list">
+                            <li><strong>Coordination:</strong> carriers, clients, and customs brokers; issued and reviewed declarations. English on site.</li>
+                            <li><strong>Process:</strong> improved the existing Excel document-checking workflow, increasing processing efficiency by approximately 30%.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="cases" class="section case-entry-section">
+        <div class="container">
+            <p class="case-entry-kicker">Inspectable engineering workflows · 2026.10</p>
+            <h2 class="section-title">Open the demo. Inspect the decisions.</h2>
+            <p class="section-lead">Three demos you can open: rescheduling production after a machine fails, checking properties and units in a BIM model, and viewing a reconstructed street in the browser. Each explains its design choices, evidence and limits.</p>
+            <div class="case-entry-links">
+                <a href="cases/manufacturing.html"><span>01 · Manufacturing planning</span><b>Outage → compare → confirm → continue</b><small>Recorded results online, live solver when run locally</small></a>
+                <a href="cases/ifc-review.html"><span>02 · BIM model check (IFC)</span><b>Type and unit → fill gaps → verify</b><small>A three-slab sample model I made, with the full report</small></a>
+                <a href="cases/driving.html"><span>03 · Driving scene in 3D</span><b>Offline experiment → browser exploration</b><small>A real street from about 8 s of video, with offline test scores</small></a>
+            </div>
+            <p class="case-entry-more"><a href="cases/en.html">Read all three cases →</a></p>
+        </div>
+    </section>
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title">Selected projects</h2>
+            <p class="section-lead">Start with three projects: GPU computing, an engineering agent and observability. More research and course work is indexed below.</p>
+            <div class="projects-grid projects-selected">
+                <article class="project-card project-featured" id="proj-tj3">
+                    <div class="project-card-header">
+                        <span class="project-year">2026.09</span>
+                        <span class="project-type">TechJam Track 3 · GPU kernel</span>
+                    </div>
+                    <h3>fp16x3-transformer — fp32-class accuracy on fp16 tensor cores</h3>
+                    <p class="project-affil">Re-measured in October 2026: three T4 GPU sessions · 13 shapes (model and input sizes) · 117 accuracy checks · Did not place</p>
+                    <div class="project-tech">
+                        <span>Fused SDPA</span><span>torch.compile</span><span>Numerical parity</span>
+                    </div>
+                    <ul class="project-details">
+                        <li><strong>Method</strong> Attention uses fused SDPA, so the full score matrix is never stored. In the linear layers, hand-written Triton kernels split each fp32 value into a high and a low fp16 part, and one compensated matrix multiply on the tensor cores keeps the error at fp32 level.</li>
+                        <li><strong>Evidence</strong> Median speedup over three T4 sessions is <strong>2.875×</strong> against the competition's FP32 reference, which stores the full attention score matrix. Most of it comes from fused attention; in the September ablation the median was 2.30× without fp16x3 and 2.83× with it. All 117 accuracy checks pass, with maximum absolute error <span class="measurement">9.83e-6</span> against a limit of 2e-3.</li>
+                        <li><strong>Startup</strong> An extra profile skips torch.compile and cuts the first call from 10.6–37.7 s to 3.7–8.0 s. The bar is at most 2% slower than the shipped setup at steady state: 12 of 13 shapes met it in one T4 session and all 13 in another; the one that missed passed 2 of 3 repeats, so the profile stays opt-in. All 234 accuracy checks pass both times. The 2.875× above was measured before this profile was added.</li>
+                    </ul>
+                    <details class="project-evidence"><summary>Full September 2026 experiment and competition-version notes</summary>
+                    <ul class="project-details">
+                        <li><strong>Problem</strong>　The hardest shape, <code>seq_len=100000</code>, needs roughly 20.5 TB just for the baseline attention score matrix. Not a speed problem — it simply cannot run.</li>
+                        <li><strong>What it does</strong>　Fused SDPA (the memory-efficient backend) reduces attention-score storage from O(S²) to O(S); attention computation remains O(S²). The 100k shape is chunked into a preallocated output tensor. Every baseline submodule and parameter name is kept, so a strict weight copy still succeeds and the comparison stays apples-to-apples.</li>
+                        <li><strong>Result</strong>　13/13 gradeable shapes PASS at a worst absolute error of 9.5e-6 against a 2e-3 gate; median speedup versus the FP32 reference is <strong>2.83×</strong> on a T4 (per-shape median of three independent runs, range 1.57×–5.22×) / 2.07× on a P100 (fused attention only). A separate full-length 100k forward pass uses FP16, peaking at 14.2 GB and taking 184 s on the T4; it has no runnable full FP32 baseline and is excluded from the speedup summary. Correctness was checked in FP32 on a truncated sequence.</li>
+                        <li><strong>Further speed-up</strong>　A hand-written <strong>fp16x3</strong> linear layer: each operand is split into an fp16 hi + lo pair and fed to one cuBLAS tensor-core GEMM with K tripled — <strong>fp32-class accuracy on the fp16 tensor cores</strong>. The GEMM-bound shape goes 1.09× → 1.57×, the median 2.30× → 2.83×. The cost: worst error rises from 3.2e-6 to 9.5e-6, still about 200 times inside the gate.</li>
+                        <li><strong>The trade-off</strong>　On gradeable shapes, plain fp16 autocast reaches 4.01×, but its worst absolute error of 2.04e-3 exceeds <code>atol=0.002</code>, so it passes only on the relative-error branch. It is disabled by default; these shapes use the fp16x3 path, which stays well inside the absolute limit.</li>
+                        <li><strong>Three hand-written kernel families were all measured; one ships</strong>　fp16x3. A fused add+LayerNorm matched Inductor without beating it, and a split-operand attention kernel reached fp32-class accuracy but lost on speed — both left off. The archived probe shows that the FLASH_ATTENTION backend in the then-tested Torch environment was unavailable on P100 and T4.</li>
+                    </ul>
+                    </details>
+                    <div class="project-actions">
+                        <a href="https://github.com/LUOaini1213/fp16x3-transformer" class="btn btn-sm btn-primary" target="_blank" rel="noopener">GitHub</a>
+                        <a href="https://github.com/LUOaini1213/fp16x3-transformer/blob/c8fe1cf7807d5633a1b75773d2ab03461318cb22/results/next/usability_summary.md" class="btn btn-sm btn-outline" target="_blank" rel="noopener">Re-measurement report</a>
+                        <a href="https://github.com/LUOaini1213/fp16x3-transformer/blob/0936d91bc38752aecd9e066287d8f4c47652dee7/README.md#what-the-measurements-support" class="btn btn-sm btn-outline" target="_blank" rel="noopener">Runtime evidence</a>
+                        <a href="https://github.com/LUOaini1213/fp16x3-transformer/blob/0936d91bc38752aecd9e066287d8f4c47652dee7/docs/QUICKSTART.md" class="btn btn-sm btn-outline" target="_blank" rel="noopener">Run and verify</a>
+                    </div>
+                </article>
+
+                <article class="project-card project-featured" id="proj-packing">
+                    <div class="project-card-header">
+                        <span class="project-year">2026</span>
+                        <span class="project-type">Open source · packing</span>
+                    </div>
+                    <h3>Civil Buddy · packing engine + workbench</h3>
+                    <p class="project-affil">Python packing engine · Rust workbench · MIT license</p>
+                    <div class="project-tech">
+                        <span>Python</span><span>HITL</span><span>Eval</span><span>FastAPI</span>
+                    </div>
+                    <ul class="project-details">
+                        <li>A civil-engineering workbench: 16 domains / 66 job roles, each drafting from its own SOP. One of them, packing, has a calculation engine, which computes the coordinates and container counts; the model does not write them.</li>
+                        <li>Packing job: on the packing page, a program first works out the crates from a sentence or a material table and suggests a container count; once a person confirms, it computes the actual count and where each crate goes, and draws the 3D view. When a packing list is named in the workbench chat there is no such confirmation: the program computes it all in one go and writes an internal draft.</li>
+                        <li>From 2 public samples I derived 16 cargo lists (4 or 7 kinds of item each, one piece of each kind) and packed each in 8 rounds, two of them with longer pieces: all 128 packing runs complete. The cargo fits in 71; in the other 57 at least one piece is wider than the container when laid flat, so they go back to a person to revise. CI reruns two of the lists on every push. Local workflow: crate → confirm → draw.</li>
+                    </ul>
+                    <div class="project-highlight">
+                        <span class="highlight-label">Rule</span>
+                        <span>Tools compute numbers · the model only routes</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://github.com/LUOaini1213/civil-buddy" class="btn btn-sm btn-primary" target="_blank" rel="noopener">GitHub</a>
+                        <a href="https://github.com/LUOaini1213/civil-buddy/blob/main/docs/civil-buddy/prd-pack-ship.md" class="btn btn-sm btn-outline" target="_blank" rel="noopener">User path (in Chinese)</a>
+                        <a href="https://github.com/LUOaini1213/civil-buddy/releases" class="btn btn-sm btn-outline" target="_blank" rel="noopener">Workbench trial build (no packing engine)</a>
+                    </div>
+                </article>
+
+                <article class="project-card project-featured" id="proj-tj1">
+                    <div class="project-card-header">
+                        <span class="project-year">2026.09</span>
+                        <span class="project-type">TechJam Track 1 · Agent middleware</span>
+                    </div>
+                    <h3>Glass Box — Agent observability plane</h3>
+                    <p class="project-affil">TypeScript / Fastify · Key-free replay demo · Did not place</p>
+                    <div class="project-tech">
+                        <span>OpenTelemetry</span><span>Tracing</span><span>Redaction</span><span>Policy gate</span>
+                    </div>
+                    <ul class="project-details">
+                        <li><strong>Problem</strong>　After an Agent Run you only see the final output. Which tools ran, which step failed, how many tokens it burned, whether a secret leaked — all invisible.</li>
+                        <li><strong>What it does</strong>　Draws every Run as a timeline, one bar per model turn, tool call and policy check, named per the OpenTelemetry GenAI conventions. One <code>GET /api/runs/:id/trace</code> returns the full record; a failed step is marked <code>error</code> and can be opened directly.</li>
+                        <li><strong>Export recovery</strong> Traces can go to an outside monitoring backend over OTLP, and each run shows whether they were accepted, rejected or left unconfirmed. Against a local test receiver, delivery resumes after HTTP 503s, timeouts and a killed process. A crash right after the receiver accepts a batch can still send it twice.</li>
+                        <li><strong>Secrets</strong>　The configured key and key-shaped strings are removed before records are stored or sent to the browser. Prompts that match secret-reading patterns are refused, and a run is stopped when such a command starts; in the optional container mode, each turn runs in a disposable container.</li>
+                        <li><strong>Scope</strong>　The Playground, Agent CRUD, Codex Runtime and ECS path come from the official starter; the observability plane is mine. Single-user proof of concept — an ordinary container is not multi-tenant isolation.</li>
+                    </ul>
+                    <div class="project-actions">
+                        <a href="https://github.com/LUOaini1213/track1" class="btn btn-sm btn-primary" target="_blank" rel="noopener">GitHub</a>
+                        <a href="https://github.com/LUOaini1213/track1/blob/main/docs/OTLP_DELIVERY.md" class="btn btn-sm btn-outline" target="_blank" rel="noopener">Recovery and overhead</a>
+                        <a href="https://youtu.be/ARw1wfMX-JU" class="btn btn-sm btn-outline" target="_blank" rel="noopener">3-min demo</a>
+                    </div>
+                </article>
+            </div>
+            <div class="project-index" aria-labelledby="project-index-heading">
+                <h3 id="project-index-heading">More projects</h3>
+                <p>Expand a title for methods, results, evidence and limits.</p>
+                <details class="project-index-item" id="proj-keeta">
+                    <summary><span class="project-index-title">Keeta review analysis · Reproducible customer feedback across markets</span><span class="project-index-meta">Public data · Text analysis</span></summary>
+                    <div class="project-index-content">
+                    <div class="project-card-header"><span class="project-year">2026</span><span class="project-type">Personal project · Voice of customer</span></div>
+                    <p class="project-affil">Public App Store reviews · Not affiliated with Keeta / Meituan</p>
+                    <div class="project-tech"><span>Python</span><span>SQL</span><span>Ollama</span><span>Bootstrap</span></div>
+                    <ul class="project-details">
+                        <li>Analyze 2,572 reviews across seven markets in the frozen 2026-09-27 snapshot (at most the latest 500 per market, so the periods differ). The dashboard shows topic shares among low-star reviews, market differences and small-sample notices.</li>
+                        <li>Compare multilingual rules with local LLM labels. An independent pandas implementation checks the SQL metrics; CI reconciles the report, dashboard and data definitions.</li>
+                        <li>The 180 reference labels are AI-assisted, not independent human annotation. Self-selected reviews do not establish population-wide satisfaction or business impact.</li>
+                    </ul>
+                    <div class="project-actions"><a href="https://luoaini1213.github.io/keeta-review-voc/" class="btn btn-sm btn-primary" target="_blank" rel="noopener">Live dashboard</a><a href="https://github.com/LUOaini1213/keeta-review-voc/blob/main/REPORT.md" class="btn btn-sm btn-outline" target="_blank" rel="noopener">Analysis report</a><a href="https://github.com/LUOaini1213/keeta-review-voc" class="btn btn-sm btn-outline" target="_blank" rel="noopener">GitHub</a></div>
+                    </div>
+                </details>
+                <details class="project-index-item" id="proj-llm-eval">
+                    <summary><span class="project-index-title">LLM judge experiments — when majority votes mislead</span><span class="project-index-meta">Open source · Model evaluation</span></summary>
+                    <div class="project-index-content">
+                    <div class="project-card-header"><span class="project-year">2026</span><span class="project-type">Open source · Model evaluation</span></div>
+
+                    <p class="project-affil">Project Moonshot · Local models · Recomputable evidence</p>
+                    <div class="project-tech"><span>Python</span><span>Ollama</span><span>Bootstrap</span><span>Moonshot</span></div>
+                    <ul class="project-details"><li>Compare a single judge with juries and audit how references, answer order and writing style affect grading.</li>
+                        <li>Majority votes mislead when most judges cannot do the task: on 96 SQL answers, the majority of five 3–4B local judges is right 58% of the time, against 91% for qwen3.5:4b alone. Raw judgments and the plan written before the main run are in the repository.</li>
+                        <li>The main comparison sets a five-judge majority against phi4-mini, the best single judge in the pilot: +2.25 points of accuracy on 400 answers, with a post-hoc 95% interval of [-0.25, 4.98] when the 188 questions are resampled whole, so the majority is not shown to be better. All 20 intervals across five seeds, two draw counts and two resampling schemes cross zero.</li>
+                        <li>The test sets are author-built, and answers are marked by rule (matching values or SQL execution results). This independent project is not affiliated with AI Verify Foundation or IMDA.</li></ul>
+                    <div class="project-actions"><a href="https://github.com/LUOaini1213/llm-eval-experiments" class="btn btn-sm btn-primary" target="_blank" rel="noopener">GitHub</a><a href="https://github.com/LUOaini1213/llm-eval-experiments/blob/main/results/e1/cluster_sensitivity.md" class="btn btn-sm btn-outline" target="_blank" rel="noopener">Statistical sensitivity</a></div>
+                </div>
+                </details>
+                <details class="project-index-item" id="proj-navsim">
+                    <summary><span class="project-index-title">NAVSIM ability ladder — what caps planning scores</span><span class="project-index-meta">Open source · Autonomous driving evaluation</span></summary>
+                    <div class="project-index-content">
+                    <div class="project-card-header">
+                        <span class="project-year">2026.08 – 2026.10</span>
+                        <span class="project-type">Open source · Autonomous driving evaluation</span>
+                    </div>
+
+                    <p class="project-affil">Full navtest: 12,146 scenes / 44 driving sessions · trained on 98,318 navtrain scenes · three seeds per input set</p>
+                    <div class="project-tech">
+                        <span>NAVSIM</span><span>Ablation</span><span>Confidence intervals</span><span>Baseline reproduction</span>
+                    </div>
+                    <ul class="project-details">
+                        <li><strong>Problem</strong>　NAVSIM v1.1 is a public benchmark for driving planners; its score, PDMS, runs from 0 to 1. What limits it — model capacity, or missing inputs? One baseline cannot tell you.</li>
+                        <li><strong>Approach</strong>　Score planners that see different inputs (acceleration, ground-truth object boxes, map centerline, human speed, logged path) with the same scoring data over 12,146 scenes. Brackets are 95% intervals from resampling whole driving sessions. The pipeline reproduces the published baselines: ConstantVelocity 0.207 (paper 0.206), the official EgoStatusMLP checkpoints 0.655 / 0.674 / 0.663 (paper 0.664±0.009), Human 0.946 (paper 0.948).</li>
+                        <li><strong>Finding 1</strong>　The hand-written kinematic rule scores 0.489; adding the map centerline gains <strong>+0.296</strong> [+0.233, +0.356]; adding ground-truth boxes and a brake gains +0.040 [+0.028, +0.051]. Information and control law change together there, so the ratio is not the value of a map against objects.</li>
+                        <li><strong>Finding 2</strong>　Past the map, speed and path have similar headroom: the human speed profile is worth +0.049; the logged path is worth only +0.010 as scored, because the way I resample it costs comfort points, and +0.047 with comfort scored as perfect.</li>
+                        <li><strong>Finding 3</strong>　Once the small MLP planner I trained has the map, adding the ground-truth boxes of the eight nearest objects lowers its score by <strong>0.041</strong> [0.016, 0.067], while the open-loop loss barely moves (0.290 → 0.295). Two Singapore sessions carry 54% of that penalty.</li>
+                        <li><strong>The usual metric is only a coarse filter</strong>　Open-loop error (ADE, mean distance from the human trajectory) correlates with PDMS at <strong>−0.83</strong> in rank over nine map-conditioned models and <strong>−0.64</strong> over the seven competitive ones. The two with the lowest error are also the two best scorers; among the rest the order flips in places: dropout 0.2 has a lower error than no regularisation (0.768 vs 0.820 m) but a lower score (0.805 vs 0.818, one seed each), though that gap is not significant when whole sessions are resampled.</li>
+                        <li><strong>Scope</strong>　The same MLP architecture loses to a hand-written rule with the same map on the 135 held-out scenes of an earlier 563-scene split (0.527 vs 0.730) and wins on the full one (0.823 vs 0.785) after both training data and evaluation scenes grew, so the findings above use only the full split. PDMS comes from non-reactive simulation, not closed loop: other agents replay their logs. Planners given the ground-truth map or boxes are analysis instruments, not deployable results. No camera or LiDAR planner (such as TransFuser) was run.</li>
+                    </ul>
+                    <div class="project-highlight">
+                        <span class="highlight-label">The point</span>
+                        <span>Open-loop error is only a coarse filter: it screens out models that regularisation broke, but its order among models with close scores is unreliable.</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://github.com/LUOaini1213/navsim-ability-ladder" class="btn btn-sm btn-primary" target="_blank" rel="noopener">GitHub</a>
+                        <a href="https://github.com/LUOaini1213/navsim-ability-ladder/blob/main/results/navtest/session_clustered.md" class="btn btn-sm btn-outline" target="_blank" rel="noopener">Confidence intervals</a>
+                    </div>
+                </div>
+                </details>
+                <details class="project-index-item" id="proj-cuda">
+                    <summary><span class="project-index-title">cuda-fused-layernorm — hand-written CUDA against Triton on the same card</span><span class="project-index-meta">Open source · GPU kernel</span></summary>
+                    <div class="project-index-content">
+                    <div class="project-card-header">
+                        <span class="project-year">2026.09</span>
+                        <span class="project-type">Open source · GPU kernel</span>
+                    </div>
+
+                    <p class="project-affil">CUDA C++ (NVRTC) · same-card three-way comparison on a T4 · 12 cases</p>
+                    <div class="project-tech">
+                        <span>CUDA C++</span><span>Triton</span><span>warp shuffle</span><span>Controlled comparison</span>
+                    </div>
+                    <ul class="project-details">
+                        <li><strong>What</strong>　The Triton fused residual-add + LayerNorm kernel rewritten in CUDA C++ (NVRTC): warp-shuffle plus shared-memory block reduction, with an accuracy gate and a numerical-stability sweep.</li>
+                        <li><strong>Result</strong>　The operator alone on one T4, over 12 shape and dtype cases: the median speedup over PyTorch eager is 1.341× for Triton and 1.087× for my CUDA port. The port is slower than Triton in all 12 (median <strong>0.812×</strong>, best 0.997×), and inside a 6-layer Transformer it gives no speedup over eager either (median 0.983×).</li>
+                        <li><strong>Open question</strong>　Both kernels use fixed launch settings. Thread count alone does not explain the gap: at D=1024 both launch 256 threads per row, and the port still runs at 0.851× (fp32) and 0.844× (fp16) of Triton.</li>
+                        <li><strong>Accuracy</strong>　Every recorded run passed the kernel a wrong eps (the constant that prevents division by zero), so the fp32 error is about 20× that of eager and fails the accuracy gate. The wrapper is fixed; accuracy and speed still need a GPU rerun.</li>
+                    </ul>
+                    <div class="project-actions">
+                        <a href="https://github.com/LUOaini1213/cuda-fused-layernorm" class="btn btn-sm btn-primary" target="_blank" rel="noopener">GitHub</a>
+                    </div>
+                </div>
+                </details>
+                <details class="project-index-item" id="proj-vllm">
+                    <summary><span class="project-index-title">vllm-sm75-throughput — why vLLM slows down 10.9× at two requests on a GTX 1650</span><span class="project-index-meta">Open source · Inference diagnosis</span></summary>
+                    <div class="project-index-content">
+                    <div class="project-card-header">
+                        <span class="project-year">2026.09</span>
+                        <span class="project-type">Open source · Inference diagnosis</span>
+                    </div>
+
+                    <p class="project-affil">GTX 1650 (sm_75) · cross-check on a T4 · fp16 GEMM</p>
+                    <div class="project-tech">
+                        <span>vLLM</span><span>cuBLAS</span><span>Tensor Cores</span><span>Attribution</span>
+                    </div>
+                    <ul class="project-details">
+                        <li><strong>Problem</strong>　On a GTX 1650, vLLM serving Qwen2.5-0.5B in fp16 falls from 119.5 to 11.0 tok/s between one and two concurrent requests (10.9×). On the surface anything could be the cause.</li>
+                        <li><strong>What it comes down to</strong>　An fp16 matrix multiply shows the same step: going from one input row (one request) to two, the effective weight-read bandwidth drops 99.5 → <strong>4.3 GiB/s</strong> (0.04×).</li>
+                        <li><strong>Cross-check</strong>　The same script on a T4, also sm_75 but with tensor cores, gives 106.7 → 88.1 GiB/s (0.83×), consistent over three shapes. Missing tensor cores are the leading explanation; PyTorch, CUDA and driver versions also differ between the two runs.</li>
+                        <li><strong>Reported upstream</strong>　The matrix-multiply drop is filed against PyTorch (issue #195716) and the deployment trap, with a warning proposal, against vLLM (issue #54950: --dtype half is a performance trap on tensor-core-less Turing cards).</li>
+                    </ul>
+                    <div class="project-actions">
+                        <a href="https://github.com/LUOaini1213/vllm-sm75-throughput" class="btn btn-sm btn-primary" target="_blank" rel="noopener">GitHub</a>
+                    </div>
+                </div>
+                </details>
+                <details class="project-index-item" id="proj-eda">
+                    <summary><span class="project-index-title">EDA Copilot — OpenROAD flow Q&amp;A that stops and asks when the metric is unclear</span><span class="project-index-meta">Open source · Flow Q&amp;A</span></summary>
+                    <div class="project-index-content">
+                    <div class="project-card-header">
+                        <span class="project-year">2026.09</span>
+                        <span class="project-type">Open source · Flow Q&amp;A</span>
+                    </div>
+
+                    <p class="project-affil">Ran RTL→GDSII myself · 1,215-chunk corpus with provenance · guard on/off comparison</p>
+                    <div class="project-tech">
+                        <span>OpenROAD / ORFS</span><span>Retrieval QA</span><span>Stop guard</span><span>QoR</span>
+                    </div>
+                    <ul class="project-details">
+                        <li><strong>Corpus</strong>　Ran the full nangate45/gcd back-end flow in the official image and cut the 46 reports/logs/stage metrics plus 31 scripts and docs into 1,215 chunks; scripts, logs and reports are cited to the line, module docs to the section.</li>
+                        <li><strong>Stop guard</strong>　Seven structured stop codes (ambiguous metric, setup/hold unspecified, out of scope, …): 12/12 should-stop questions stop with the right code. With the guard off, all 12 are answered anyway, each with a citation, which makes a wrong answer easier to believe.</li>
+                        <li><strong>Evaluation</strong>　Hit@5 is 22/23 on 23 retrieval questions, with BM25 and hybrid tied. I wrote all 35 cases and tuned the guard on them; on 20 questions kept out of tuning it gets 14. From the run itself: setup timing is not closed (TNS −7.18 ns, WNS −0.16 ns), with timing buffers already at 18.7% of standard-cell area.</li>
+                        <li><strong>Scope</strong>　No language model: answers are the retrieved passages themselves. Example-scale design, open 45 nm library, default parameters; a digital back-end QoR report, not fab yield data.</li>
+                    </ul>
+                    <div class="project-actions">
+                        <a href="https://github.com/LUOaini1213/eda-copilot" class="btn btn-sm btn-primary" target="_blank" rel="noopener">GitHub</a>
+                    </div>
+                </div>
+                </details>
+                <details class="project-index-item" id="proj-tj2">
+                    <summary><span class="project-index-title">RecAgent — an agent that runs its own ML experiments</span><span class="project-index-meta">TechJam Track 2 · Autonomous ML agent</span></summary>
+                    <div class="project-index-content">
+                    <div class="project-card-header">
+                        <span class="project-year">2026.08 – 2026.09</span>
+                        <span class="project-type">TechJam Track 2 · Autonomous ML agent</span>
+                    </div>
+
+                    <p class="project-affil">KuaiRand-Pure video recommendation data · official scoring protocol · did not place</p>
+                    <div class="project-tech">
+                        <span>LightGBM</span><span>AutoML</span><span>Ranking</span><span>LLM in the loop</span>
+                    </div>
+                    <ul class="project-details">
+                        <li><strong>Problem</strong>　The track asks not for a hand-tuned model but for an agent that inspects data, engineers features, trains, evaluates and reflects on its own.</li>
+                        <li><strong>Result</strong>　On the official test set the primary metric, the mean of two ranking scores (GAUC and nDCG@5), is 0.6015 against 0.5946 for the official FM (factorization machine) baseline, +0.0069 — in 23 scored iterations (cap 50), CPU-only, about 3.5 hours of active time, overnight idle not counted (cap 6 h). Against this project's own FM reproduction (0.5943) the gain is +0.0072, 95% interval +0.0058 to +0.0086. One feature group comes from the dataset's own undated video statistics table and may overlap the test period; without it, a single model's lead over FM on validation falls from 0.0064 to 0.0026.</li>
+                        <li><strong>Who did what</strong>　Claude, run through Claude Code, proposed each hypothesis, wrote the code and read the official evaluator's scores. I gave five goal-level instructions and edited no model code; that count comes from my own run log.</li>
+                    </ul>
+                    <div class="project-actions">
+                        <a href="https://github.com/LUOaini1213/recagent-techjam2026-track2" class="btn btn-sm btn-primary" target="_blank" rel="noopener">GitHub</a>
+                    </div>
+                </div>
+                </details>
+                <details class="project-index-item" id="proj-tj4">
+                    <summary><span class="project-index-title">ByteSize — recommend only once the evidence is enough</span><span class="project-index-meta">TechJam Track 4 · Conversational search</span></summary>
+                    <div class="project-index-content">
+                    <div class="project-card-header">
+                        <span class="project-year">2026.08 – 2026.09</span>
+                        <span class="project-type">TechJam Track 4 · Conversational search</span>
+                    </div>
+
+                    <p class="project-affil">50,000-item catalog · 0 tokens / $0 · did not place</p>
+                    <div class="project-tech">
+                        <span>Stop-or-ask rules</span><span>Late fusion</span><span>Fully offline</span>
+                    </div>
+                    <ul class="project-details">
+                        <li><strong>Problem</strong>　In multi-turn shopping dialogue a common failure is recommending as soon as the candidate pool gets small. A small pool does not mean the agent knows enough: the last few items can be near-identical, and ranking them is a coin flip.</li>
+                        <li><strong>What it does</strong>　Every turn asks one explicit question: is the evidence sufficient? If yes, recommend; if not, ask once more. The controller goes by the scenario, what the shopper has said and the pool size; it never sees the target or the conditions the simulated shopper has not stated yet. It asks no extra questions from turn 9 of 10 and does not change the ranking function.</li>
+                        <li><strong>Result</strong>　On 800 simulated sessions, compared with the same agent with its three extra-question rules switched off, the target ranks first in 672 instead of 612, reaches the top 10 equally often (97.4%) and all 8 groups of 100 improve, for slightly longer dialogues (2.71 → 2.90 turns). On the 200 public sessions used for development, the target always reaches the top 10. All of it at 0 tokens and $0.</li>
+                        <li><strong>Scope</strong>　The 800 sessions are my own sample from the same catalog, sharing no target product with the public set; this is not an official leaderboard.</li>
+                    </ul>
+                    <div class="project-actions">
+                        <a href="https://github.com/LUOaini1213/track4" class="btn btn-sm btn-primary" target="_blank" rel="noopener">GitHub</a>
+                    </div>
+                </div>
+                </details>
+                <details class="project-index-item" id="proj-counterask">
+                    <summary><span class="project-index-title">Counterask — when answering would be a guess, the tool asks back</span><span class="project-index-meta">WebMCP Challenge · Open source</span></summary>
+                    <div class="project-index-content">
+                    <div class="project-card-header">
+                        <span class="project-year">2026.09</span>
+                        <span class="project-type">WebMCP Challenge · Open source</span>
+                    </div>
+
+                    <p class="project-affil">9,901 real menswear products (Amazon Reviews 2023) · one page, no server · 0 tokens</p>
+                    <div class="project-tech">
+                        <span>WebMCP</span><span>Sentence parsing</span><span>Stop-or-ask rules</span><span>Category-tree questions</span>
+                    </div>
+                    <ul class="project-details">
+                        <li><strong>What</strong>　A menswear storefront that offers search, cart and other tools to AI agents through WebMCP, a browser interface for exposing a page's functions. When many products match and one more answer would narrow them down, search returns a question instead of a guessed ranking; the tool for answering it exists only while the question is open. An agent can fill in the checkout form but only a person can submit it. One page, no server, no model call. Checked by hand on Chrome 152 with WebMCP enabled: the eleven permanent tools and the checkout form are all listed, the answering tool comes and goes with the question, and checkout stops in front of the Place-order button with nothing submitted.</li>
+                        <li><strong>Reading a whole sentence</strong>　An agent relays "a leather belt, nothing with a snap, not over $50", not two search-box words. Budget, refusals, stated attributes and "any is fine" are parsed in a fixed order, and no word is read twice. On 800 sentences generated from real product records, Hit@10 (target in the top 10) went from 0.793 with a keyword matcher to 0.999 with the parser, and refusals read as requirements from 100% to 0 (165 sentences). Those sentences were written along with the parser. On sentences by three language-model writers who had never seen it, the parser as it stood before this test (0.993 on its own 800 sentences) scored 0.783 and read 70% of the refusals as wishes; after three rounds of repair, the same sentences, which the repaired parser had not seen either, give <strong>0.916</strong> and 25%. What it still misreads is listed in the README. 203 hand-written cases and a 4,000-sentence fuzzer run in npm test.</li>
+                        <li><strong>When to ask</strong>　A question is judged by how many candidates its answer is expected to remove; missing data is not a mismatch, attributes recorded on under 45% of the pool are never asked about, and a question that clears fewer than 10 candidates is not worth a turn. Two other rules, stopping once the leader looks clear and looking one question ahead, were measured, brought no real gain and are not used.</li>
+                        <li><strong>Scope and credit</strong>　The simulated shopper answers instantly and only tells the truth, so neither benchmark measures what a person's patience or a missing attribute costs. The store can only ask about attributes its product records contain: after the index rebuild, material is recorded on 69% of products (from 56%), fit on only 9% (from 8%). Teammate Cui Zixuan built an independent implementation of the same design (the cuizi-rewrite branch of the counterask repo); five of its ideas were folded back into this one.</li>
+                    </ul>
+                    <div class="project-actions">
+                        <a href="https://luoaini1213.github.io/counterask-webmcp/" class="btn btn-sm btn-primary" target="_blank" rel="noopener">Live</a>
+                        <a href="https://github.com/LUOaini1213/counterask-webmcp" class="btn btn-sm btn-outline" target="_blank" rel="noopener">GitHub</a>
+                    </div>
+                </div>
+                </details>
+                <details class="project-index-item" id="proj-repostguard">
+                    <summary><span class="project-index-title">RepostGuard — detect AI-generated images on the repost, not the original</span><span class="project-index-meta">Open source · Image forensics</span></summary>
+                    <div class="project-index-content">
+                    <div class="project-card-header">
+                        <span class="project-year">2026.08 – 2026.10</span>
+                        <span class="project-type">Open source · Image forensics</span>
+                    </div>
+
+                    <p class="project-affil">Frozen CLIP + DINOv2 features + forensic statistics · CPU-only · 19 test conditions</p>
+                    <div class="project-tech">
+                        <span>Image forensics</span><span>Robustness</span><span>Bootstrap CIs</span><span>Leakage control</span>
+                    </div>
+                    <ul class="project-details">
+                        <li><strong>Why framed this way</strong>　What circulates on a platform is rarely the original: it has been compressed, shrunk or cropped. A score on clean originals says little about how a detector handles such copies, so this one is scored on the transformed image.</li>
+                        <li><strong>Result</strong>　Latest sealed test, 384 originals under 19 conditions: mean AUC <strong>0.904</strong> — 0.989 on fresh images from the SID-Set dataset and 0.820 on StyleGAN-XL, a generator it had never seen.</li>
+                        <li><strong>Decision policy</strong>　Three outcomes: likely AI, needs review, low signal. No false flags on 192 real originals (one-sided 95% upper bound 1.55%); counting all 19 versions of each image, 87.2% go to review and 15.0% of the AI ones are flagged without it (29.2% on SID-Set, 0.8% on StyleGAN-XL). Cautious by design, with low coverage on its own.</li>
+                        <li><strong>Model selection</strong>　Eight new classifier heads were scored against gates fixed in advance. None passed, so the earlier head stays the default.</li>
+                        <li><strong>Scope</strong>　Small tests from few real sources and generators. The shipped heads are for non-commercial research, because part of their training data is CC-BY-NC-SA-4.0. <strong>Built against the TikTok TechJam Track 5 brief and never submitted to Devpost — not a competition entry, no placement claimed.</strong></li>
+                    </ul>
+                    <div class="project-actions">
+                        <a href="https://github.com/LUOaini1213/tiktok-techjam-2026-track5" class="btn btn-sm btn-primary" target="_blank" rel="noopener">GitHub</a>
+                    </div>
+                </div>
+                </details>
+                <details class="project-index-item" id="proj-my-ask">
+                    <summary><span class="project-index-title">malaysia-auto-ask · Malaysian car registrations, from official files to queries</span><span class="project-index-meta">Open source · Data Q&amp;A</span></summary>
+                    <div class="project-index-content">
+                    <div class="project-card-header">
+                        <span class="project-year">2026.08 – 2026.09</span>
+                        <span class="project-type">Open source · Data Q&amp;A</span>
+                    </div>
+
+                    <p class="project-affil">1.44M official records · counted with Hive, recounted in Python; MySQL serves the counts · synthetic demo kept separate</p>
+                    <div class="project-tech">
+                        <span>SQL</span><span>lineage</span><span>HITL</span><span>Eval</span>
+                    </div>
+                    <ul class="project-details">
+                        <li><strong>Data</strong>　<strong>1,436,804</strong> official car registrations (January 2025 to August 2026) go through Python validation and a single-node HDFS / Hive / YARN run into 1,536 aggregates.</li>
+                        <li><strong>Checks</strong>　Hive and an independent Python pass agree on all 1,536 aggregates, and the copy loaded into MySQL matches them; 130 query reconciliations pass. CI repeats the MySQL step.</li>
+                        <li><strong>Queries</strong>　A fixed-SQL API and a local page read the aggregates from MySQL 8.4; every answer carries its metric definition and source version.</li>
+                        <li><strong>Ask-the-data demo</strong>　On synthetic numbers. If wholesale (TIV) versus registrations is unclear, or the year is not in the database, it stops and asks a person. Of 30 self-written questions it answers 22 correctly and stops on 8.</li>
+                        <li><strong>Scope</strong>　The Hive / YARN run was a one-off on a single node, and MySQL stores aggregates, not the original records. The publisher has since revised its files: a rebuild on 23 December counts 769 more registrations than this snapshot.</li>
+                    </ul>
+                    <div class="project-highlight">
+                        <span class="highlight-label">Run locally</span>
+                        <span>python scripts/serve.py --demo · the synthetic-data demo, standard library only</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://github.com/LUOaini1213/malaysia-auto-ask" class="btn btn-sm btn-primary" target="_blank" rel="noopener">GitHub</a>
+                    </div>
+                </div>
+                </details>
+                <details class="project-index-item" id="proj-lpmip">
+                    <summary><span class="project-index-title">LP / MIP from scratch — how much the formulation matters</span><span class="project-index-meta">Open source · Operations research</span></summary>
+                    <div class="project-index-content">
+                    <div class="project-card-header">
+                        <span class="project-year">2026.09</span>
+                        <span class="project-type">Open source · Operations research</span>
+                    </div>
+
+                    <p class="project-affil">Two-phase simplex + branch and bound + Gomory cuts · cross-checked against the open-source solver HiGHS · 58 tests</p>
+                    <div class="project-tech">
+                        <span>Linear programming</span><span>Integer programming</span><span>Simplex</span><span>Cutting planes</span>
+                    </div>
+                    <ul class="project-details">
+                        <li><strong>The main result</strong>　One problem — minimum fleet size for a fixed timetable — written two ways. Choosing which trip follows which gives a <strong>totally unimodular</strong> constraint matrix, so the LP relaxation is integral and branch and bound closes in <strong>a single node</strong>. Assigning each trip to a numbered vehicle gives the identical answer (3 vehicles), but the lower bound drops from 3.0 to <strong>1.0</strong> and even 4 to 6 trips take <strong>21 to 31 nodes</strong>. Same solver; only the formulation changed.</li>
+                        <li><strong>How big should big-M be</strong>　Another problem, production planning with fixed costs, uses output ≤ M × (run or not). Tightening M from 10000 to each product's own capacity moves the relaxation bound from 1086.54 to <strong>970.51</strong> and the node count from 19 to <strong>5</strong>, with the optimum unchanged at 953.</li>
+                        <li><strong>The textbook warning is real</strong>　On Beale's 1955 degenerate example, Dantzig pricing <strong>cycles and has not terminated after 203 iterations</strong>; Bland's rule converges in <strong>9</strong>. The shipped default is Dantzig with an iteration cap that restarts under Bland, locked by a test. On the Klee-Minty cube, Dantzig takes exactly 2^n - 1 iterations (7 / 15 / 31 / 63 / 127 for n=3..7), to the step.</li>
+                        <li><strong>Cuts help, but not always</strong>　Three of four knapsacks go from 17/27/35 nodes to 1, but <strong>the 12-item one is the counterexample</strong>: the bound improves (163.44 to 160.33) and the tree still grows from 29 to <strong>31</strong>. Validity is checked by enumeration: over the <strong>5,376 integer points</strong> of the 8-, 10- and 12-item knapsacks, no feasible one is cut off.</li>
+                        <li><strong>Scope</strong>　<strong>A personal project from September 2026, not coursework or a job.</strong> All instances are small; the largest are an 80x120 dense LP, a 14-item knapsack and an 8-trip multi-depot problem, on a dense tableau simplex that does not scale; <strong>column generation is not implemented</strong>, though it is the usual route to large vehicle-scheduling problems. The 80x120 LP takes 43.5x as long as HiGHS (one machine); only the two smallest LPs run faster.</li>
+                    </ul>
+                    <div class="project-actions">
+                        <a href="https://github.com/LUOaini1213/lp-mip-from-scratch" class="btn btn-sm btn-primary" target="_blank" rel="noopener">GitHub</a>
+                    </div>
+                </div>
+                </details>
+                <details class="project-index-item" id="proj-campusbus">
+                    <summary><span class="project-index-title">Campus shuttle routing — how large a network must be before a heap pays off</span><span class="project-index-meta">Open source · Time-dependent routing</span></summary>
+                    <div class="project-index-content">
+                    <div class="project-card-header">
+                        <span class="project-year">2026.09</span>
+                        <span class="project-type">Open source · Time-dependent routing</span>
+                    </div>
+
+                    <p class="project-affil">23 nodes / 58 directed edges, time-dependent · four solvers cross-checked over 600 queries · 43 tests</p>
+                    <div class="project-tech">
+                        <span>Time-dependent shortest path</span><span>Cross-validation</span><span>Tail latency</span><span>Map matching</span>
+                    </div>
+                    <ul class="project-details">
+                        <li><strong>Correctness does not rest on one solver</strong>　A binary-heap Dijkstra, A*, a label-correcting reference and brute-force enumeration agree across <strong>600</strong> cross-checked queries; A* expands 42.48% fewer nodes than plain Dijkstra and upper-bound pruning, measured separately, 20.41% fewer; both stay optimal on <strong>600/600</strong>. Brute force is the only independent reference: the other three share an assumption and, on a network built so that leaving later can mean arriving earlier (non-FIFO), <strong>were wrong together by 38 minutes</strong>.</li>
+                        <li><strong>Isolate the variable before concluding</strong>　Dijkstra takes O((|E| + |V|) log |V|) with a binary heap and O(|E| + |V|²) with a linear scan, but on the 23-node network, where a query expands 12 nodes on average, <strong>the difference does not show</strong>. So the two were compared on generated grid networks: the heap version is about <strong>1.6x</strong> as fast at 100 nodes and about <strong>17x</strong> as fast at 4,900.</li>
+                        <li><strong>A latency figure needs its method attached</strong>　In one run on one Windows PC, HTTP p99 is <strong>0.56 ms</strong> for one client, 25.6 ms for 16 clients that keep their connections and 18.2 ms for 16 that open a new one each time. With the server's default listen backlog of 5, that last figure was <strong>509 ms</strong>: overflowing connections had to retry. The p50 does not show it (4.23 ms in the same run). Solving itself has a p99 of 0.035 ms.</li>
+                        <li><strong>Fleet size is not continuous</strong>　It is loop time plus turnaround, divided by the headway and rounded up, so it drops in steps: a 26.81 min peak loop on a 4 min headway with a 3 min turnaround needs 8 vehicles, and <strong>removing one requires a 6.75% cut in loop time</strong> (to 25 min) — a 6% cut removes none. "Travel time down x%" and "n fewer vehicles" are separate claims.</li>
+                        <li><strong>Scope</strong>　<strong>This is a September 2026 rebuild, not the original 2024 coursework.</strong> The original traces and code were not kept, so its results cannot be reproduced here. The network and the speed history are <strong>synthetic</strong>. What is rebuilt is the method: both the routing and its checks are code you can run, and a script compares the README's main numbers with the stored results.</li>
+                    </ul>
+                    <div class="project-actions">
+                        <a href="https://github.com/LUOaini1213/campus-bus-routing" class="btn btn-sm btn-primary" target="_blank" rel="noopener">GitHub</a>
+                    </div>
+                </div>
+                </details>
+                <details class="project-index-item" id="proj-ce5001">
+                    <summary><span class="project-index-title">Flooded multimodal networks: DEM, SUMO, LLM agents</span><span class="project-index-meta">NUS · CE5001</span></summary>
+                    <div class="project-index-content">
+                    <div class="project-card-header">
+                        <span class="project-year">2026</span>
+                        <span class="project-type">NUS · CE5001</span>
+                    </div>
+
+                    <p class="project-affil">Course project · report PDF</p>
+                    <div class="project-tech">
+                        <span>SUMO</span><span>LLM</span><span>Eval</span>
+                    </div>
+                    <ul class="project-details">
+                        <li><strong>Situation</strong> How buses and cars should reroute in a flood. Network, demand and inundation data were separate, and it was unclear whether a simple rule is enough or a model is needed, and whether dense and sparse networks need the same answer.</li>
+                        <li><strong>Task</strong> Join terrain, road network, demand and flood data in one evaluation pipeline; run buses and cars in one simulation and report them separately; use experiments to decide when rules suffice and when to use a model.</li>
+                        <li><strong>Action</strong> ~3,500 lines / 10 modules. Five policies (no rerouting, a rule, the rule adapted to driver types, a small local model, a large cloud model) × 8 conditions (two districts, two flood levels, navigation on or off) × the same 5 random seeds: <strong>200</strong> simulation runs. The bus data covers <strong>793</strong> service-direction pairs and <strong>5,201</strong> stops island-wide; about 50 routes per district enter the simulation.</li>
+                        <li><strong>Result</strong> At Marina, with a 2.5 m flood level and no in-car navigation, the rule cut resilience loss (RTA) by <strong>62.2%</strong> versus no rerouting (mean of 5 seeds). That is the best of 8 conditions; the others range from 31% lower to 22% higher. The local and cloud models cut it by at most 11.5%. These runs had a unit error in the reroute trigger; see the corrigendum at the front of the report.</li>
+                    </ul>
+                    <div class="project-actions">
+                        <a href="files/CE5001_report.pdf" class="btn btn-sm btn-primary" target="_blank" rel="noopener">Report PDF</a>
+                    </div>
+                </div>
+                </details>
+                <details class="project-index-item" id="proj-aye">
+                    <summary><span class="project-index-title">AYE weaving: counts, simulation, ramp metering</span><span class="project-index-meta">NUS · CE5203 group</span></summary>
+                    <div class="project-index-content">
+                    <div class="project-card-header">
+                        <span class="project-year">2026</span>
+                        <span class="project-type">NUS · CE5203 group</span>
+                    </div>
+
+                    <p class="project-affil">Course project by a group of four; I did the video counting and the SUMO simulation · public repo</p>
+                    <div class="project-tech">
+                        <span>YOLOv11</span><span>SUMO</span>
+                    </div>
+                    <ul class="project-details">
+                        <li>Situation: on Singapore's westbound Ayer Rajah Expressway (AYE), joining and leaving traffic weaves between Exits 9 and 11 and jams at peak. Task: calibrate a simulation on counted traffic, then compare variable speed limits, ramp metering, and both.</li>
+                        <li>Action: <strong>43</strong> min peak and <strong>60</strong> min off-peak video at <strong>4</strong> stations; SUMO 7 nodes / 6 edges; <strong>12</strong> experiments. Mean flow in the weaving section about <strong>5,060</strong> veh/h, counted before a fix to the counting code and not recounted.</li>
+                        <li>Result: rerun over six random seeds, ramp metering has the lowest time loss on the modelled road in every seed (48% to 55% below doing nothing at peak). Once the delay of vehicles held before entry is added, ramp metering is worse than doing nothing in 5 of 6 peak seeds and all 6 off-peak, and no other strategy is better in every seed. The original course report's <strong>22.7%</strong> cut in network time loss does not reproduce in the rerun.</li>
+                    </ul>
+                    <div class="project-actions">
+                        <a href="https://github.com/LUOaini1213/ce5203-aye-weaving" class="btn btn-sm btn-primary" target="_blank" rel="noopener">GitHub</a>
+                    </div>
+                </div>
+                </details>
+                <details class="project-index-item" id="proj-llm">
+                    <summary><span class="project-index-title">Traffic coordination: approve / reject only</span><span class="project-index-meta">NUS · CE5212 course</span></summary>
+                    <div class="project-index-content">
+                    <div class="project-card-header">
+                        <span class="project-year">2026</span>
+                        <span class="project-type">NUS · CE5212 course</span>
+                    </div>
+
+                    <p class="project-affil">Course project · part of the code and one run's decision log are public; the loop that asks the model for approval is not</p>
+                    <div class="project-tech">
+                        <span>LLM</span><span>SUMO</span>
+                    </div>
+                    <ul class="project-details">
+                        <li>Situation: asked to write simulator commands itself, a small local model copied the placeholder text from its prompt, and the commands did nothing. Task: rules propose; the model only approves or rejects.</li>
+                        <li>Action: a SUMO network of about <strong>11.7 × 8.6</strong> km, calibrated on <strong>2,874</strong> measured speeds; <strong>645</strong> commuters simulated door to door, of three types: time-sensitive, price-sensitive and poorly informed.</li>
+                        <li>Result: the simulation checked once a minute, 180 times. <strong>137</strong> checks (<strong>76%</strong>) had no action to approve and never called the model; the other <strong>43</strong> were all passenger-information broadcasts, and the model approved every one. It never stopped anything, so the run shows that the model is usually not needed, not how good its judgement is. Course simulation, not operating data.</li>
+                    </ul>
+                    <div class="project-actions">
+                        <a href="https://github.com/LUOaini1213/ce5212-llm-coordinator" class="btn btn-sm btn-primary" target="_blank" rel="noopener">GitHub</a>
+                    </div>
+                </div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Product</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">PRD / acceptance</span>
+                        <span class="skill-tag">Axure</span>
+                        <span class="skill-tag">VOC / personas</span>
+                        <span class="skill-tag">Gates &amp; eval</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Agents</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Tools compute / humans confirm</span>
+                        <span class="skill-tag">Grok Build · Claude</span>
+                        <span class="skill-tag">DeepSeek API</span>
+                        <span class="skill-tag">Whitelisted SQL</span>
+                        <span class="skill-tag">Metrics / table lineage</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Site &amp; supply chain</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Purchase orders / suppliers</span>
+                        <span class="skill-tag">Outlook mail extraction</span>
+                        <span class="skill-tag">Customs coordination</span>
+                        <span class="skill-tag">Rhino (basic)</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Engineering background</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">SUMO / TraCI</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">Machine learning (NUS course)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="campus" class="section">
+        <div class="container">
+            <h2 class="section-title">Campus</h2>
+            <div class="campus-grid" style="grid-template-columns:1fr;">
+                <div class="campus-card">
+                    <div class="campus-icon">🏛️</div>
+                    <h3>Class Youth League secretary</h3>
+                    <span class="campus-date">2024.09 – 2025.06</span>
+                    <p>Ran class sessions and volunteering; helped peers with job resources. University “outstanding member” award. Other undergrad posts omitted.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Contact</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span class="contact-icon">📧</span>
+                        <div>
+                            <strong>Email</strong>
+                            <a href="mailto:e1576499@u.nus.edu">e1576499@u.nus.edu</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📞</span>
+                        <div>
+                            <strong>Phone</strong>
+                            <a href="tel:+6580848140">+65 8084 8140</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📍</span>
+                        <div>
+                            <strong>Location</strong>
+                            <span>Singapore</span>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">🐙</span>
+                        <div>
+                            <strong>GitHub</strong>
+                            <a href="https://github.com/LUOaini1213" target="_blank" rel="noopener">github.com/LUOaini1213</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📄</span>
+                        <div>
+                            <strong>CV</strong>
+                            <a href="mailto:wenjiluo7@gmail.com">On request by e-mail</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-status">
+                    <div class="status-card">
+                        <span class="status-dot"></span>
+                        <p>The approach stays the same: tools compute, humans confirm, evals rerun.<br>
+                        Happy to talk about agents, evaluation and engineering workflows.<br>
+                        <span class="status-meta">NUS · graduating Jan 2027 · based in Singapore</span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top" title="Back to top" tabindex="-1">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M7.41 15.41L12 10.83l4.59 4.58L18 14l-6-6-6 6z" fill="currentColor"/></svg>
+    </button>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Wenjie Luo</p>
+            <p class="footer-sub">NUS · AI product · Project showcase updated 2026-12-24</p>
+            <p class="footer-sub"><a href="index.html">中文</a> · <a href="mailto:e1576499@u.nus.edu">Email</a></p>
+        </div>
+    </footer>
+
+    <script>
+        const themeToggle = document.getElementById('themeToggle');
+        let stored;
+        try { stored = localStorage.getItem('theme'); } catch (_) { /* Storage may be disabled. */ }
+        if (stored === 'dark' || (!stored && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.setAttribute('data-theme', 'dark');
+        }
+        themeToggle.addEventListener('click', () => {
+            const current = document.documentElement.getAttribute('data-theme');
+            const next = current === 'dark' ? 'light' : 'dark';
+            document.documentElement.setAttribute('data-theme', next);
+            try { localStorage.setItem('theme', next); } catch (_) { /* Theme still changes without storage. */ }
+        });
+
+        const navToggle = document.querySelector('.nav-toggle');
+        const navLinks = document.querySelector('.nav-links');
+        navToggle.addEventListener('click', () => {
+            const isOpen = navLinks.classList.toggle('active');
+            navToggle.classList.toggle('active');
+            navToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        });
+
+        const languageLinks = Array.from(document.querySelectorAll('.nav-lang, .footer-sub a'))
+            .filter(link => /^(index|en)\.html$/.test(link.getAttribute('href')))
+            .map(link => ({ link, page: link.getAttribute('href') }));
+        function syncLanguageLinks() {
+            languageLinks.forEach(({ link, page }) => link.setAttribute('href', page + window.location.hash));
+        }
+        window.addEventListener('hashchange', syncLanguageLinks);
+        syncLanguageLinks();
+
+        function revealProject(target) {
+            if (target instanceof HTMLDetailsElement) target.open = true;
+            for (let parent = target.parentElement; parent; parent = parent.parentElement) {
+                if (parent instanceof HTMLDetailsElement) parent.open = true;
+            }
+        }
+        function revealProjectHash() {
+            let id;
+            try { id = decodeURIComponent(window.location.hash.slice(1)); }
+            catch { return; }
+            const target = document.getElementById(id);
+            if (!target) return;
+            revealProject(target);
+            target.scrollIntoView({ behavior: 'instant', block: 'start' });
+        }
+        window.addEventListener('hashchange', revealProjectHash);
+        revealProjectHash();
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                const href = this.getAttribute('href');
+                if (!href || href === '#') return;
+                const target = document.getElementById(decodeURIComponent(href.slice(1)));
+                if (target) {
+                    e.preventDefault();
+                    revealProject(target);
+                    history.pushState(null, '', href);
+                    syncLanguageLinks();
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    navLinks.classList.remove('active');
+                    navToggle.classList.remove('active');
+                    navToggle.setAttribute('aria-expanded', 'false');
+                }
+            });
+        });
+
+        const navbar = document.querySelector('.navbar');
+        const sectionIds = ['about', 'insights', 'education', 'experience', 'cases', 'projects', 'contact'];
+        const navAnchors = Array.from(document.querySelectorAll('.nav-links a[href^="#"]'));
+        function updateNavActive() {
+            if (window.scrollY > 50) navbar.classList.add('scrolled');
+            else navbar.classList.remove('scrolled');
+            let current = '';
+            const offset = 120;
+            for (const id of sectionIds) {
+                const el = document.getElementById(id);
+                if (el && el.getBoundingClientRect().top - offset <= 0) current = id;
+            }
+            navAnchors.forEach(a => {
+                a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+            });
+        }
+        window.addEventListener('scroll', updateNavActive, { passive: true });
+        updateNavActive();
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) entry.target.classList.add('visible');
+            });
+        }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+        document.querySelectorAll('.project-card, .blog-card, .campus-card, .timeline-item, .skill-category, .metric-item, .deliver-card, .exp-integrated').forEach(el => {
+            el.classList.add('fade-in');
+            observer.observe(el);
+        });
+
+        const backToTop = document.getElementById('backToTop');
+        let ticking = false;
+        window.addEventListener('scroll', () => {
+            if (!ticking) {
+                requestAnimationFrame(() => {
+                    if (window.scrollY > 500) {
+                        backToTop.classList.add('visible');
+                        backToTop.setAttribute('tabindex', '0');
+                    } else {
+                        backToTop.classList.remove('visible');
+                        backToTop.setAttribute('tabindex', '-1');
+                    }
+                    ticking = false;
+                });
+                ticking = true;
+            }
+        }, { passive: true });
+        backToTop.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+</body>
+</html>
