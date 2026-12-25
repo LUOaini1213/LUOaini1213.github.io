@@ -12,6 +12,14 @@
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="alternate" hreflang="en" href="https://luoaini1213.github.io/en.html">
     <link rel="alternate" hreflang="zh-CN" href="https://luoaini1213.github.io">
+    <!-- readers whose browser is not in Chinese get the English page; the 中文 link there still opens this one -->
+    <script>
+        (function () {
+            var lang = (navigator.languages && navigator.languages[0]) || navigator.language || '';
+            var fromEnglish = document.referrer.indexOf(location.origin + '/en.html') === 0;
+            if (lang && !/^zh/i.test(lang) && !fromEnglish) location.replace('en.html' + location.hash);
+        })();
+    </script>
     <title>罗文杰 | Wenjie Luo — 土木交通 + 软件</title>
 
     <meta property="og:type" content="website">
